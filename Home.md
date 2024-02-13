@@ -16,9 +16,9 @@ Nom | Pseudo Github | US personnelle décrite | US personelle implémentée
 
 ## Technologies choisies
 
-* Backend : 
-* Frontend : 
-* ... 
+* Backend : FastAPI
+* Frontend : React
+* Une DB (à voir)
 
 ## Site du projet
 
