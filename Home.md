@@ -18,7 +18,7 @@ Notre client est un CIO de deux magasin d’informatique, les services qu’ils 
 
 * Backend : FastAPI
 * Frontend : React
-* Une DB (à voir)
+* Une DB
 
 ## Site du projet
 
