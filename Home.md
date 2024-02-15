@@ -12,7 +12,7 @@ Nom | Pseudo Github | US personnelle décrite | US personelle implémentée
 
 ## Description du projet
 
-Notre client est un CEO de deux magasin d’informatique, les services qu’ils propose sont des achats en gros pour des clients spécifique, des petites réparations et de petite achats d’électronique (coque, téléphone,..). Celui-ci nous a demandé de faire un site web vitrine sur lequel on tomberait en recherchant son magasin sur internet. Ce site web aurait comme fonctionnalité de base une vue d’ensemble sur la localisation de ses magasins, ses offres,.. Celui-ci permettrais aussi de se connecter en tant que client et commander en gros des produits. Il est important de savoir que pour être client, il faut que le CEO/administrateur l’autorise.
+Notre client est un CEO de trois magasin d’informatique, les services qu’ils propose sont des achats en gros pour des clients spécifique, des petites réparations et de petite achats d’électronique (coque, téléphone,..). Celui-ci nous a demandé de faire un site web vitrine sur lequel on tomberait en recherchant son magasin sur internet. Ce site web aurait comme fonctionnalité de base une vue d’ensemble sur la localisation de ses magasins, ses offres,.. Celui-ci permettrais aussi de se connecter en tant que client et commander en gros des produits. Il est important de savoir que pour être client, il faut que le CEO/administrateur l’autorise.
 
 ## Technologies choisies
 
