@@ -20,28 +20,43 @@
 
 [notamment son domaine d'activité, son entreprise, etc... ]
 
+Monsieur Mourtaza,
+Profession: gérant de la société Star Mobile. Grossiste dans les appareils électronique et accessoires.
+
 ## 1.2 Contacts avec le client
+Par téléphone et sur place au point de vente
 
 ### 1.2.1 Organisation des interactions avec le client
 
+Initiation: Faire une proposition au client.
+Premier contact: Discuter du projet avec le client.
+Deuxième contact: clarifier les objectifs et les attentes du client pour le site web et planifier des réunions et des revues.
+Troisième contact: Présenter le MVP et prendre les photos et informations des produits du magasin.
+Quatrième contact: Faire une démo des fonctionnalités avancées.
+Cinquième contact: Montrer le résultat final avec les dernières corrections et ajouts.
+
 ### 1.2.2 Compte-rendu de tous les contacts avec le client
- 
 _[prises de notes importantes, à mettre sur le wiki, même si brouillonnes, sous quelque forme que ce soit]_
 
 
-| Date         | Eléments discutés     | Feedback du client |
-|--------------|-----------------------|--------------------|
-|              |                       |                    |
-|              |                       |                    |
-|              |                       |                    |
+| Date         | Eléments discutés     | Feedback du client  |
+|--------------|-----------------------|-------------------- |
+|12/02/2024    |Introduction au projet | Intéressé et curieux.
+|14/02/2024    |Discuter des sites web | Le site doit offrir
+               |concurrents et de sa   | un accès exclusifs à
+               |vision du sien.        | certaines fonctionnalités
+                                       | pour les clients inscrits 
+                                       | et l'expérience utilisateur 
+                                       | doit être fluide.
+
 
 
 # 2. Description du Projet
-
+Développer un site web pour la société Star Mobile.
 ## 2.1 Contexte
-
+Dans le cadre d'un projet de 2ème Bachelier en TI, il est demandé de créer une web/app pour un client. Le développement de cette web/app est documentée et gérée par l'équipe avec l'aide d'un coach.
 ## 2.2. Description du besoin 
-
+La société Star Mobile aimerait offrir une nouvelle solution à ses clients et développer l'accessibilité à ses produits en créant un site web. Le site web permettrait de toucher de potentiels nouveaux clients et faciliter l'accès à l'information des produits pour les clients actuels. Actuellement les clients se déplacent sur le point de vente pour faire leur commande.
 _[claire et complète + comment il se débrouille actuellement]_
 
 ## 2.3. Solution imaginée avec le client 
@@ -52,7 +67,7 @@ _[bien expliquer l'objectif du projet, mieux avec des maquettes dès que possibl
 _En quoi est-ce que développer votre projet a de la valeur et répond spécifiquement aux besoins du client ?_
 
 ## 2.5. Contraintes 
-
+La facilité de navigation et le moyen de passer des commandes doit être optimales pour la rétention des clients. Les comptes peuvent être créé mais ceux-ci doivent être validés par l'admin.
 _[technologies, demandes du client, performances, budgétaires, langues, documentation, planning, etc...]_
 
 ## 2.6. Alternatives existantes
