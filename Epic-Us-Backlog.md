@@ -40,6 +40,25 @@ Pour rappel, une US analysée comporte :
 - la **référence** aux autres US liées, à faire avant ou après, est indiquée pour bien comprendre le contexte
 - les **critères d'acceptation** clairs et complets, sous forme de scénario (voire de checklist), permettant de définir précisément si une US est bien implémentée, complètement (attention aux cas d'erreurs également)
 
+    Affichage des produits :
+        En tant qu'utilisateur, je veux pouvoir parcourir les produits sur la page d'accueil afin de découvrir les dernières offres.
+        En tant qu'utilisateur, je veux voir des images de haute qualité des produits avec des descriptions claires pour prendre des décisions d'achat éclairées.
+        En tant qu'utilisateur, je veux pouvoir trier les produits par catégorie pour trouver plus facilement ce que je recherche.
+
+    Panier d'achat :
+        En tant qu'utilisateur, je veux pouvoir ajouter des produits à mon panier en un seul clic depuis la page de détail du produit.
+        En tant qu'utilisateur, je veux pouvoir voir un résumé de mon panier avec le nombre total d'articles et le montant total avant de passer à la caisse.
+        En tant qu'utilisateur, je veux pouvoir supprimer des articles de mon panier ou modifier les quantités avant de finaliser ma commande.
+
+    Processus de paiement :
+        En tant qu'utilisateur, je veux pouvoir choisir parmi différentes options de paiement sécurisées, telles que carte de crédit, PayPal, ou virement bancaire.
+        En tant qu'utilisateur, je veux recevoir une confirmation de commande avec un numéro de suivi une fois mon paiement accepté.
+        En tant qu'utilisateur, je veux pouvoir revenir en arrière à tout moment pendant le processus de paiement pour modifier mes informations ou ma sélection d'articles.
+
+    Gestion du compte utilisateur :
+        En tant qu'utilisateur, je veux pouvoir créer un compte en fournissant mon nom, mon adresse e-mail et un mot de passe sécurisé.
+        En tant qu'utilisateur, je veux pouvoir me connecter à mon compte pour accéder à mon historique de commandes et mettre à jour mes informations personnelles.
+        En tant qu'utilisateur, je veux recevoir des notifications par e-mail sur l'état de mes commandes, telles que la confirmation de commande, l'expédition et la livraison.
 
 
 Fournir également avant d'implémenter : 
