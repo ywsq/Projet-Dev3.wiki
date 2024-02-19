@@ -39,15 +39,11 @@ Cinquième contact: Montrer le résultat final avec les dernières corrections e
 _[prises de notes importantes, à mettre sur le wiki, même si brouillonnes, sous quelque forme que ce soit]_
 
 
-| Date         | Eléments discutés     | Feedback du client  |
-|--------------|-----------------------|-------------------- |
-|12/02/2024    |Introduction au projet | Intéressé et curieux.
-|14/02/2024    |Discuter des sites web | Le site doit offrir
-|              |concurrents et de sa   | un accès exclusifs à
-|              |vision du sien.        | certaines fonctionnalités
-|              |                       | pour les clients inscrits 
-|              |                       | et l'expérience utilisateur 
-|              |                       | doit être fluide.
+| Date       | Éléments discutés      | Feedback du client                               |
+|------------|------------------------|--------------------------------------------------|
+| 12/02/2024 | Introduction au projet | Intéressé et curieux.                            |
+| 14/02/2024 | Discuter des sites web | Le site doit offrir un accès exclusif à certaines fonctionnalités pour les clients inscrits et l'expérience utilisateur doit être fluide. |
+
 
 
 
