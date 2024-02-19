@@ -21,7 +21,6 @@ _[La descriptions des différents types d'utilisateurs de l'application, par exe
 
 _Chaque étudiant décrit ici un EPIC, avec les maquettes associées, pour bien comprendre globalement l'application. La liste des fonctionnalités ("User Stories) des Epic est listée. (Le détail n'est pas obligatoire dans un premier temps.)_
 
-- Une page html basique : Elle servira de base pour tous le code futur.
 - Affichage des produits : Les utilisateurs doivent pouvoir voir une sélection de produits avec des images, des descriptions et des prix.
 - Panier d'achat : Les utilisateurs doivent pouvoir ajouter des produits à leur panier et voir un résumé de leur sélection.
 - Processus de paiement : Les utilisateurs doivent pouvoir passer par un processus de paiement fluide et sécurisé pour finaliser leurs achats.
