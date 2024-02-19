@@ -15,9 +15,8 @@ Notre client est un CEO de trois magasin d’informatique, les services qu’ils
 
 ## Technologies choisies
 
-* Backend : FastAPI
+* Backend : node.js avec express
 * Frontend : React
-* Une DB
 
 ## Site du projet
 
