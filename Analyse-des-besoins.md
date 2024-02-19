@@ -43,11 +43,11 @@ _[prises de notes importantes, à mettre sur le wiki, même si brouillonnes, sou
 |--------------|-----------------------|-------------------- |
 |12/02/2024    |Introduction au projet | Intéressé et curieux.
 |14/02/2024    |Discuter des sites web | Le site doit offrir
-               |concurrents et de sa   | un accès exclusifs à
-               |vision du sien.        | certaines fonctionnalités
-                                       | pour les clients inscrits 
-                                       | et l'expérience utilisateur 
-                                       | doit être fluide.
+|              |concurrents et de sa   | un accès exclusifs à
+|              |vision du sien.        | certaines fonctionnalités
+|              |                       | pour les clients inscrits 
+|              |                       | et l'expérience utilisateur 
+|              |                       | doit être fluide.
 
 
 
@@ -65,17 +65,17 @@ _[bien expliquer l'objectif du projet, mieux avec des maquettes dès que possibl
 
 ## 2.4. Objectif / valeur ajoutée du projet pour le client 
 _En quoi est-ce que développer votre projet a de la valeur et répond spécifiquement aux besoins du client ?_
+Le site permettrait aux clients de Star Mobile de consulter directement les articles via le site web. De plus le site permet à Star Mobile de se professionnaliser et de toucher un plus large public et amener de potentiels nouveaux clients.
 
 ## 2.5. Contraintes 
 La facilité de navigation et le moyen de passer des commandes doit être optimales pour la rétention des clients. Les comptes peuvent être créé mais ceux-ci doivent être validés par l'admin.
 _[technologies, demandes du client, performances, budgétaires, langues, documentation, planning, etc...]_
 
 ## 2.6. Alternatives existantes
- 
 _[avec comparaisons d'autres applications similaires existantes + mise en valeur de ce projet-ci]_
+NT Mobiel
 
 ## 2.7. Objectifs long terme de ce projet 
-
 _[S'il y en a, quid du suivi, de la maintenance, du coût ?]_
 
 ## 2.8. Présentation des principes de conception UI et du Design
