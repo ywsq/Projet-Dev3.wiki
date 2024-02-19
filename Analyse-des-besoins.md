@@ -43,8 +43,12 @@ _[prises de notes importantes, à mettre sur le wiki, même si brouillonnes, sou
 |------------|------------------------|--------------------------------------------------|
 | 12/02/2024 | Introduction au projet | Intéressé et curieux.                            |
 | 14/02/2024 | Discuter des sites web | Le site doit offrir un accès exclusif à certaines fonctionnalités pour les clients inscrits et l'expérience utilisateur doit être fluide. |
-
-
+|            |                        |                                                  |
+|            |                        |                                                  |
+|            |                        |                                                  |
+|            |                        |                                                  |
+|            |                        |                                                  |
+|            |                        |                                                  |
 
 
 
