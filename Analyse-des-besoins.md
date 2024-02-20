@@ -80,7 +80,7 @@ _[technologies, demandes du client, performances, budgétaires, langues, documen
 
 La facilité de navigation et le chemin du client pour passer une commande doit être optimale et rapide pour ne pas désister des clients à l'achat.
 
-Les comptes peuvent être créé mais ceux-ci doivent être validés par l'administrateur.
+Les visiteurs du site peuvent créer un compte client mais ceux-ci doivent être validés par l'administrateur.
 
 ## 2.6. Alternatives existantes
 _[avec comparaisons d'autres applications similaires existantes + mise en valeur de ce projet-ci]_
