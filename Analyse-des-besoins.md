@@ -76,8 +76,11 @@ _En quoi est-ce que développer votre projet a de la valeur et répond spécifiq
 Le site permettrait aux clients de Star Mobile de consulter directement les articles via le site web. De plus le site permet à Star Mobile de se professionnaliser et de toucher un plus large public et amener de potentiels nouveaux clients.
 
 ## 2.5. Contraintes 
-La facilité de navigation et le moyen de passer des commandes doit être optimales pour la rétention des clients. Les comptes peuvent être créé mais ceux-ci doivent être validés par l'admin.
 _[technologies, demandes du client, performances, budgétaires, langues, documentation, planning, etc...]_
+
+La facilité de navigation et le chemin du client pour passer une commande doit être optimales et rapide pour ne pas désister des clients à l'achat.
+
+Les comptes peuvent être créé mais ceux-ci doivent être validés par l'administrateur.
 
 ## 2.6. Alternatives existantes
 _[avec comparaisons d'autres applications similaires existantes + mise en valeur de ce projet-ci]_
