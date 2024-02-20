@@ -95,3 +95,4 @@ Hiérarchie Visuelle : Utilisation d'une hiérarchie visuelle pour guider les ut
 Convivialité : Offrir une expérience utilisateur fluide. Les éléments interactifs sont placés de manière logique et les actions sont facilement compréhensibles.
 
 Consistance : Cohérence visuelle à travers toutes les pages de notre site. Les éléments de navigation, les boutons et les styles visuels sont uniformes pour éviter toute confusion et offrir une expérience homogène.
+![site-persuasif-hierarchie-visuelle](https://github.com/ywsq/Projet-Dev3/assets/147057159/7ab08d92-ce99-486b-ad03-bbb93ba3da89)
