@@ -6,30 +6,36 @@
 
 # 1. Backend
 
-**[Technologies choisies avec justification]**
+node.js avec express
+
 
 ## 1.1 Justification du choix 
 
-[Cette justification (et toutes celles qui suivent) doit être argumentée avec indication des sources utilisées (par ex. lien vers la biblio spécifiant le n° de la ressource). Elle doit mentionner les technologies concurrentes et indiquer en quoi celle choisie se démarque des autres.  Le choix effectué ne doit pas être trivial.  
+Nous avons choisis node.js du à sa simplicité de programmation avec le JavaScript. Node.js nous permet aussi de coder en temps réel avec les côter client et serveur qui sont en JavaScripts. L'outils est considérer comme très performent même si pour un site de e commerce avec un faible nombre de visite cela n'est pas le plus important.
 
-Exemples de ce qu'il ne faut pas faire : 
-"Nous avons choisi Django" 
-- "parce que nous avons fait du Python en Q1 "
-- "parce que nous avions envie d'apprendre cette technologique "
-- "parce que c'est une technologie très utilisée sur Internet ]
+Nous avons aussi choisis d'utiliser le Framework express.js pour se nombreux outils qu'il offre pour les applications web, cela va nous permettre de de programmer de manière rapide. Il est aussi connu pour le développement API. il va aussi nous permettre à de programmer en groupe plus facilement avec la collaboration en réseau en temps réel.
 
 # 2. Backend : base de données
 
-**[Technologies choisies avec justification]**
+SQLite 
 
 ## 2.1 Justification du choix 
 
+On à décider d'utiliser SQLite pour sa légèreté et rapidité qu'il peut promouvoir, il prend en charge la plupart des fonctionnalité de SQL standard que nous maitrisons déja. Nous avons aussi pas besoin de configuration spécifique pour le serveur vu qu'il stocke toutes ses information sur un seul fichier. Nous pouvons aussi retrouver une librairie SQLite3 sur node.js qui nous permet d'utiliser SQLite. Nous avons décider de ne pas prendre mySQL car nous n'auront pas spécialement besoin de faire de grand schémas sql ce qui est le grand avantage de mySQL mais le rend aussi plus compliquer à implémenter<;
+
 # 3. Frontend
 
-**[Technologies choisies avec justification]**
+React avec JSX
 
 ## 3.1 Justification du choix 
 
+Nous avons décider de choisir réact en frontend pour ses performances avec la DOM virtuelle. Réact est aussi très connu ce qui le rend intéressant à connaitre pour la suite de nos travaux à l'ephec. En plus de réact, nous aurons le Framework JSX qui va nous faciliter la vie sur plusieurs points : il nous permet de dirrectement écrire du HTML dans les fichier JavaScript, il permet un développement rapide et efficace grâce a une syntaxe efficace.
 
-# 4. Autres choix
+# 4. sources 
 
+- Ionos, L. É. (2023, 27 juin). SQLite : présentation de la célèbre bibliothèque de programmes. IONOS Digital Guide. https://www.ionos.fr/digitalguide/sites-internet/developpement-web/sqlite/
+- Kinsta. (2022a, décembre 19). Qu’est-ce que React.js ? Un regard sur la bibliothèque JavaScript populaire. Kinsta®. https://kinsta.com/fr/base-de-connaissances/qu-est-react-js/ 
+- Kinsta. (2022b, décembre 19). Qu’est-ce qu’Express.js ? Tout ce que vous devez savoir. Kinsta®. https://kinsta.com/fr/base-de-connaissances/qu-est-express-js/ 
+- Mobiskill. (2023, 26 septembre). Pourquoi utiliser React pour le développement Web en 2022 ?  https://mobiskill.fr/blog/conseils-emploi-tech/pourquoi-utiliser-react-pour-le-developpement-web-en-2022/#:~:text=Les%20applications%20React.,%C3%A9galement%20%C3%AAtre%20utilis%C3%A9s%20avec%20JSX. 
+- Ravoof, S. (2023, août 22). Comprendre la technologie des bases de données : SQLite vs MySQL.Kinsta®. https://kinsta.com/fr/blog/sqlite-vs-mysql/ 
+- Thomas, T., & Thomas, T. (2021, 3 juillet). Avantages et inconvénients de Node.JS | Software Developer India. Software Developer India | Votre Développeur de Logiciels Travaille Dans Nos Locaux En Inde. https://www.software-developer-india.com/fr/avantages-et-inconvenients-de-node-js/
