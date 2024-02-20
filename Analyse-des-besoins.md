@@ -63,6 +63,7 @@ _[claire et complète + comment il se débrouille actuellement]_
 ## 2.3. Solution imaginée avec le client 
 
 _[bien expliquer l'objectif du projet, mieux avec des maquettes dès que possible pour mieux visualiser l'objectif, que ce soit des photos de dessins, faites avec un outils, etc...]_
+![Site modèle](https://github.com/ywsq/Projet-Dev3/assets/147057159/0bf160ae-b535-4941-9c3f-c0d317ce6105)
 
 ## 2.4. Objectif / valeur ajoutée du projet pour le client 
 _En quoi est-ce que développer votre projet a de la valeur et répond spécifiquement aux besoins du client ?_
