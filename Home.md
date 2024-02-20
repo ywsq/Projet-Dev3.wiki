@@ -6,7 +6,7 @@ Nom | Pseudo Github | US personnelle décrite | US personelle implémentée
 --- | ------------- | ---------- | -------------- 
 [gaetan carbonnelle] | [gaggaetan] | [Lien US] | [Lien US] 
 [Alex Laroy] | [4lex42] | [Lien US] | [Lien US] 
-[Yassa Wassiq] | [ywsq] | [Lien US] | [Lien US] 
+[Yassa Wasiq] | [ywsq] | [Lien US] | [Lien US] 
 
 
 ## Description du projet
