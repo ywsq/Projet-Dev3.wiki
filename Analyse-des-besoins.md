@@ -74,7 +74,8 @@ _[technologies, demandes du client, performances, budgétaires, langues, documen
 
 ## 2.6. Alternatives existantes
 _[avec comparaisons d'autres applications similaires existantes + mise en valeur de ce projet-ci]_
-NT Mobiel
+
+Alternative existante: NT Mobiel
 
 ## 2.7. Objectifs long terme de ce projet 
 _[S'il y en a, quid du suivi, de la maintenance, du coût ?]_
