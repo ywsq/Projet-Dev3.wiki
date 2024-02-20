@@ -78,7 +78,7 @@ Le site permettrait aux clients de Star Mobile de consulter directement les arti
 ## 2.5. Contraintes 
 _[technologies, demandes du client, performances, budgétaires, langues, documentation, planning, etc...]_
 
-La facilité de navigation et le chemin du client pour passer une commande doit être optimales et rapide pour ne pas désister des clients à l'achat.
+La facilité de navigation et le chemin du client pour passer une commande doit être optimale et rapide pour ne pas désister des clients à l'achat.
 
 Les comptes peuvent être créé mais ceux-ci doivent être validés par l'administrateur.
 
