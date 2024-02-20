@@ -66,6 +66,7 @@ _[bien expliquer l'objectif du projet, mieux avec des maquettes dès que possibl
 
 ## 2.4. Objectif / valeur ajoutée du projet pour le client 
 _En quoi est-ce que développer votre projet a de la valeur et répond spécifiquement aux besoins du client ?_
+
 Le site permettrait aux clients de Star Mobile de consulter directement les articles via le site web. De plus le site permet à Star Mobile de se professionnaliser et de toucher un plus large public et amener de potentiels nouveaux clients.
 
 ## 2.5. Contraintes 
