@@ -78,6 +78,7 @@ _[technologies, demandes du client, performances, budgétaires, langues, documen
 _[avec comparaisons d'autres applications similaires existantes + mise en valeur de ce projet-ci]_
 
 Alternative existante: NT Mobiel
+https://www.nt-mobiel.nl/en/accessories/?gad_source=1&gclid=CjwKCAiAuNGuBhAkEiwAGId4ajzlC8yD6LqqiacwJYQ3bDpyZP4-0L-ReryXWHduHH88EazwBpqLuhoCI7cQAvD_BwE
 
 ## 2.7. Objectifs long terme de ce projet 
 _[S'il y en a, quid du suivi, de la maintenance, du coût ?]_
