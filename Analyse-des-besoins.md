@@ -83,3 +83,10 @@ _[S'il y en a, quid du suivi, de la maintenance, du coût ?]_
 
 _[Explication de l'ergonomie de votre interface utilisateur, en référence aux principes vus au cours théorique, Contraintes/choix du client, maquettes du site, polices/palettes choisies, ...]_ 
 
+Clarté : interface utilisateur conçue pour être simple et intuitive, facilitant ainsi la navigation pour les utilisateurs. Nous évitons les éléments superflus et privilégions une disposition claire.
+
+Hiérarchie Visuelle : Utilisation d'une hiérarchie visuelle pour guider les utilisateurs à travers notre interface. Les éléments importants sont mis en évidence avec une taille, une couleur ou une mise en forme différente pour attirer l'attention.
+
+Convivialité : Offrir une expérience utilisateur fluide. Les éléments interactifs sont placés de manière logique et les actions sont facilement compréhensibles.
+
+Consistance : Cohérence visuelle à travers toutes les pages de notre site. Les éléments de navigation, les boutons et les styles visuels sont uniformes pour éviter toute confusion et offrir une expérience homogène.
