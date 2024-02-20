@@ -42,7 +42,7 @@ _[prises de notes importantes, à mettre sur le wiki, même si brouillonnes, sou
 | Date       | Éléments discutés      | Feedback du client                               |
 |------------|------------------------|--------------------------------------------------|
 | 12/02/2024 | Introduction au projet | Intéressé et curieux.                            |
-| 14/02/2024 | Discuter des sites web | Le site doit offrir un accès exclusif à certaines fonctionnalités pour les clients inscrits et l'expérience utilisateur doit être fluide. |
+| 14/02/2024 | Discuter du site web | Le site doit offrir avoir une bonne UX et doit donner un accès exclusif à certaines fonctionnalités pour les clients inscrits avec un compte. |
 |            |                        |                                                  |
 |            |                        |                                                  |
 |            |                        |                                                  |
