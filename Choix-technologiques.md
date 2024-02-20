@@ -11,9 +11,9 @@ node.js avec express
 
 ## 1.1 Justification du choix 
 
-Nous avons choisis node.js du à sa simplicité de programmation avec le JavaScript. Node.js nous permet aussi de coder en temps réel avec les côter client et serveur qui sont en JavaScripts. L'outils est considérer comme très performent même si pour un site de e commerce avec un faible nombre de visite cela n'est pas le plus important.
+Nous avons choisi Node.js en raison de sa simplicité de programmation avec JavaScript. Node.js nous permet également de coder en temps réel avec le côté client et serveur écrits en JavaScript. L'outil est considéré comme très performant, même si pour un site de commerce électronique avec un faible nombre de visiteurs, cela n'est pas le plus important.
 
-Nous avons aussi choisis d'utiliser le Framework express.js pour se nombreux outils qu'il offre pour les applications web, cela va nous permettre de de programmer de manière rapide. Il est aussi connu pour le développement API. il va aussi nous permettre à de programmer en groupe plus facilement avec la collaboration en réseau en temps réel.
+Nous avons aussi choisi d'utiliser le framework Express.js pour ses nombreux outils qu'il offre pour les applications web, ce qui va nous permettre de programmer de manière rapide. Il est également reconnu pour le développement d'API. Il va aussi nous permettre de programmer en groupe plus facilement avec la collaboration en réseau en temps réel.
 
 # 2. Backend : base de données
 
@@ -21,7 +21,7 @@ SQLite
 
 ## 2.1 Justification du choix 
 
-On à décider d'utiliser SQLite pour sa légèreté et rapidité qu'il peut promouvoir, il prend en charge la plupart des fonctionnalité de SQL standard que nous maitrisons déja. Nous avons aussi pas besoin de configuration spécifique pour le serveur vu qu'il stocke toutes ses information sur un seul fichier. Nous pouvons aussi retrouver une librairie SQLite3 sur node.js qui nous permet d'utiliser SQLite. Nous avons décider de ne pas prendre mySQL car nous n'auront pas spécialement besoin de faire de grand schémas sql ce qui est le grand avantage de mySQL mais le rend aussi plus compliquer à implémenter<;
+On a décidé d'utiliser SQLite pour sa légèreté et sa rapidité qu'il peut promouvoir. Il prend en charge la plupart des fonctionnalités de SQL standard que nous maîtrisons déjà. Nous n'avons également pas besoin de configuration spécifique pour le serveur, vu qu'il stocke toutes ses informations sur un seul fichier. Nous pouvons également retrouver une librairie SQLite3 sur Node.js qui nous permet d'utiliser SQLite. Nous avons décidé de ne pas prendre MySQL car nous n'aurons pas spécialement besoin de faire de grands schémas SQL, ce qui est le grand avantage de MySQL, mais le rend aussi plus compliqué à implémenter.
 
 # 3. Frontend
 
@@ -29,7 +29,7 @@ React avec JSX
 
 ## 3.1 Justification du choix 
 
-Nous avons décider de choisir réact en frontend pour ses performances avec la DOM virtuelle. Réact est aussi très connu ce qui le rend intéressant à connaitre pour la suite de nos travaux à l'ephec. En plus de réact, nous aurons le Framework JSX qui va nous faciliter la vie sur plusieurs points : il nous permet de dirrectement écrire du HTML dans les fichier JavaScript, il permet un développement rapide et efficace grâce a une syntaxe efficace.
+Nous avons décidé de choisir React en frontend pour ses performances avec la DOM virtuelle. React est également très connu, ce qui le rend intéressant à connaître pour la suite de nos travaux à l'Ephec. En plus de React, nous aurons le Framework JSX qui va nous faciliter la vie sur plusieurs points : il nous permet d'écrire directement du HTML dans les fichiers JavaScript, il permet un développement rapide et efficace grâce à une syntaxe efficace.
 
 # 4. sources 
 
