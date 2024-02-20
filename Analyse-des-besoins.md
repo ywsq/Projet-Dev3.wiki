@@ -29,10 +29,15 @@ Par téléphone et sur place au point de vente
 ### 1.2.1 Organisation des interactions avec le client
 
 Initiation: Faire une proposition au client.
+
 Premier contact: Discuter du projet avec le client.
+
 Deuxième contact: clarifier les objectifs et les attentes du client pour le site web et planifier des réunions et des revues.
+
 Troisième contact: Présenter le MVP et prendre les photos et informations des produits du magasin.
+
 Quatrième contact: Faire une démo des fonctionnalités avancées.
+
 Cinquième contact: Montrer le résultat final avec les dernières corrections et ajouts.
 
 ### 1.2.2 Compte-rendu de tous les contacts avec le client
