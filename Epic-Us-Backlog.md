@@ -22,9 +22,30 @@ _[La descriptions des différents types d'utilisateurs de l'application, par exe
 _Chaque étudiant décrit ici un EPIC, avec les maquettes associées, pour bien comprendre globalement l'application. La liste des fonctionnalités ("User Stories) des Epic est listée. (Le détail n'est pas obligatoire dans un premier temps.)_
 
 - Affichage des produits : Les utilisateurs doivent pouvoir voir une sélection de produits avec des images, des descriptions et des prix. Cette fonctionnalité garantit une expérience utilisateur immersive et informative, favorisant ainsi la découverte et l'achat de produits sur le site de vente en ligne.
-- Panier d'achat : Les utilisateurs doivent pouvoir ajouter des produits à leur panier et voir un résumé de leur sélection. Cette fonctionnalité facilite le processus d'achat en ligne en offrant aux utilisateurs un moyen pratique de gérer leurs achats avant de passer à la caisse.
+  - Un utilisateur connecter doit voir le prix et la quantité minimum qu'il doit acheter par produit.
+  - Avoir une image de chacun des produits qui est visuellement sobre et va bien sur la tonalité du site
+  - Qn peut cliquer sur un produit pour avoir plus d'informations (description) sur celui-ci. Sur cette page, les clients connecter peuvent l'ajouter au panier.
+
+
+- Panier d'achat : Les utilisateurs accepter par le vendeur doivent pouvoir ajouter des produits à leur panier et voir un résumé de leur sélection. Cette fonctionnalité facilite le processus d'achat en ligne en offrant aux utilisateurs un moyen pratique de gérer leurs achats avant de passer à la caisse.
+  - Seul les utilisateurs connecter peuvent avoir un panier
+  - Le client peut aller sur son panier d'achat, ou il peut supprimer les produits, augmenter la quantité
+  - Le client peut lancer le virement facilement
+
 - Processus de paiement : Les utilisateurs doivent pouvoir passer par un processus de paiement fluide et sécurisé pour finaliser leurs achats. Ce processus vise à optimiser l'expérience d'achat en ligne en réduisant les frictions et en inspirant confiance aux utilisateurs quant à la sécurité de leurs transactions.
+  - on proposer au client de payer de différentes manières (à voir avec le propriétaire ce qu'il veut)
+  - Un mail leur est envoyer avec ce qu'ils on commander et la confirmation de payement
+
+
 - Gestion du compte utilisateur : Les utilisateurs doivent pouvoir créer un compte, se connecter, gérer leurs informations personnelles et suivre l'état de leurs commandes. Cette fonctionnalité améliore l'expérience utilisateur en offrant un moyen centralisé pour gérer les interactions avec le site et les informations personnelles, renforçant ainsi la confiance et la fidélité des utilisateurs.
+  - Lors de la création d'un compte, il doit etre accepter par le propriétaire pour qu'il puisse acheter sur le site
+  - Une personne lambda qui va sur le site peut voir les produits mais pas le prix
+  - Il y a un bouton pour se connecter à son compte sur la page d'accueil
+  - Une fois connecter, on peut se déconnecter avec un bouton au meme endroit que le boutton de connexion de base
+  - l'utilisateur peut se créer un compte en remplissant un formulaire ou bien il peut le faire via google
+
+- Affichage admin : lorsque le propriétaire se connecte à son compte il peut voir un onglet suplémentaire avec toutes les commandes et leurs détails
+  - On peut y voir la liste de commandes (ID, Nom de l'acheteur, date d'achat, prix total..) s'il clique dessus, il peut voir tout les articles commander (quantité, prix, nom/ID article)
 
 # 3. User Stories
 
