@@ -93,6 +93,13 @@ Pour rappel, une US analysée comporte :
         
 - En tant qu'utilisateur, je veux recevoir des notifications par e-mail sur l'état de mes commandes, telles que la confirmation de commande, l'expédition et la livraison. (3)
 
+     Affichage admin : 
+- En tant que propriétaire, je veux pouvoir me connecter à mon compte administrateur afin d'accéder à un onglet supplémentaire contenant la liste complète des commandes avec leurs détails, tels que l'identifiant de la commande, le nom de l'acheteur, la date d'achat et le prix total.
+
+- En tant que propriétaire, une fois connecté à mon compte administrateur, je souhaite pouvoir visualiser la liste des commandes disponibles. Cette liste doit comprendre des informations telles que l'identifiant de la commande, le nom de l'acheteur, la date d'achat et le prix total. De plus, je veux avoir la possibilité de cliquer sur une commande spécifique pour en voir les détails.
+
+- En tant que propriétaire, lorsque je clique sur une commande spécifique dans la liste des commandes disponibles, je veux être en mesure de voir tous les articles associés à cette commande, y compris leur quantité, leur prix et leur nom ou identifiant. Cette fonctionnalité me permettra d'avoir une vue détaillée de chaque commande et des produits achetés par les clients.
+
 
 Fournir également avant d'implémenter : 
 - une découpe en **tâches techniques** avec les infos nécessaires à l'implémentation, notamment les dépendances techniques de la US : prérequis, endpoints API, tables de la DB, librairies utilisées, 
