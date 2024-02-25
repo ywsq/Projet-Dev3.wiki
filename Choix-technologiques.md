@@ -26,8 +26,9 @@ On a décidé d'utiliser SQLite pour sa légèreté et sa rapidité qu'il peut p
 Avantages de SQLite :
 - Faibles performances du serveur et besoins en mémoire (pratique car on ne connais pas encore les machines auquels on aura acces)
 - Diminue la consommation d’énergie (moins de couts)
-- Autonome et portable (tres pratique pour le cas de projet étudiant)µ
+- Autonome et portable (tres pratique pour le cas de projet étudiant)
 - pas besoin d'un serveur uniquement pour cela (contrairement a mySQL)
+
 Inconvénients de SQLite :
 - Ne peut gérer qu’une seule connexion à la fois (on ne sera jamais connecter à plusieurs sur la DB de toute façon)
 - Les performances se dégradent lorsque la taille de la base de données augmente (notre DB ne sera pas gigantesque et ne devrait pas l'etre dans les années à venir)
