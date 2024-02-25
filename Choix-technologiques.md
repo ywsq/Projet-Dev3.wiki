@@ -23,6 +23,16 @@ SQLite
 
 On a décidé d'utiliser SQLite pour sa légèreté et sa rapidité qu'il peut promouvoir. Il prend en charge la plupart des fonctionnalités de SQL standard que nous maîtrisons déjà. Nous n'avons également pas besoin de configuration spécifique pour le serveur, vu qu'il stocke toutes ses informations sur un seul fichier. Nous pouvons également retrouver une librairie SQLite3 sur Node.js qui nous permet d'utiliser SQLite. Nous avons décidé de ne pas prendre MySQL car nous n'aurons pas spécialement besoin de faire de grands schémas SQL, ce qui est le grand avantage de MySQL, mais le rend aussi plus compliqué à implémenter.
 
+Avantages de SQLite :
+- Faibles performances du serveur et besoins en mémoire (pratique car on ne connais pas encore les machines auquels on aura acces)
+- Diminue la consommation d’énergie (moins de couts)
+- Autonome et portable (tres pratique pour le cas de projet étudiant)µ
+- pas besoin d'un serveur uniquement pour cela (contrairement a mySQL)
+Inconvénients de SQLite :
+- Ne peut gérer qu’une seule connexion à la fois (on ne sera jamais connecter à plusieurs sur la DB de toute façon)
+- Les performances se dégradent lorsque la taille de la base de données augmente (notre DB ne sera pas gigantesque et ne devrait pas l'etre dans les années à venir)
+
+
 # 3. Frontend
 
 React avec JSX
@@ -33,7 +43,7 @@ Nous avons décidé de choisir React en frontend pour ses performances avec la D
 
 # 4. sources 
 
-- Ionos, L. É. (2023, 27 juin). SQLite : présentation de la célèbre bibliothèque de programmes. IONOS Digital Guide. https://www.ionos.fr/digitalguide/sites-internet/developpement-web/sqlite/
+- Ionos, L. É. (2023, 27 juin). SQLite : présentation de la célèbre bibliothèque de programmes. IONOS Digital Guide. https://www.ionos.fr/digitalguide/sites-internet/developpement-web/sqlite/ 
 - Kinsta. (2022a, décembre 19). Qu’est-ce que React.js ? Un regard sur la bibliothèque JavaScript populaire. Kinsta®. https://kinsta.com/fr/base-de-connaissances/qu-est-react-js/ 
 - Kinsta. (2022b, décembre 19). Qu’est-ce qu’Express.js ? Tout ce que vous devez savoir. Kinsta®. https://kinsta.com/fr/base-de-connaissances/qu-est-express-js/ 
 - Mobiskill. (2023, 26 septembre). Pourquoi utiliser React pour le développement Web en 2022 ?  https://mobiskill.fr/blog/conseils-emploi-tech/pourquoi-utiliser-react-pour-le-developpement-web-en-2022/#:~:text=Les%20applications%20React.,%C3%A9galement%20%C3%AAtre%20utilis%C3%A9s%20avec%20JSX. 
