@@ -8,6 +8,9 @@
 + Le schéma DB, ainsi que les autres schémas utiles, seront placés ici (datés!) Et mis à jour au fur et à mesure des changements.
 ```
 
+![image](https://github.com/ywsq/Projet-Dev3/assets/104975033/3b138bad-237e-4e17-b32d-252cc059f9d3)
+
+
 # 1. Backend
 
 ## 1.1 Organisation du code
