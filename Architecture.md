@@ -15,12 +15,12 @@
 
 ## 1.1 Organisation du code
 
-[Présentation La structure/hiérarchie des fichiers et dossiers du code source du backend]
+Nous avons des routes prévue sur le serveur nodeJS ces route vont avoir à chaque fois leur propre requête dans la DB. (il peut y avoir des paramètres dans les requeté) Le serveur renvois au frontend les données qu'il va mettre en forme.
 
 ## 1.2 Diagramme de classes UML
 
-[Diagramme de classes] 
-[Explication textuelle du diagramme de classes]
+pas de classe prévue surtout des  => app.get("/", (req, res) => {res.send("Hello World!");
+});
 
 
 # 2. Schémas, diagrammes et infos
@@ -38,8 +38,7 @@
 
 ## 3.1 Organisation du code
 
-[Présentation de la structure/hiérarchie des fichiers et dossiers du code source du frontend]
-
+va se faire au 
 ## 3.2 Apparence
 
 [Quelques screenshots pour montrer le résultat + discussion sur l'évolution depuis les premières maquettes]
