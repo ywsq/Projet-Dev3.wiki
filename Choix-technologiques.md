@@ -21,6 +21,8 @@ SQLite
 
 ## 2.1 Justification du choix 
 
+
+################ (nous avons changer de technologie)
 On a décidé d'utiliser SQLite pour sa légèreté et sa rapidité qu'il peut promouvoir. Il prend en charge la plupart des fonctionnalités de SQL standard que nous maîtrisons déjà. Nous n'avons également pas besoin de configuration spécifique pour le serveur, vu qu'il stocke toutes ses informations sur un seul fichier. Nous pouvons également retrouver une librairie SQLite3 sur Node.js qui nous permet d'utiliser SQLite. Nous avons décidé de ne pas prendre MySQL car nous n'aurons pas spécialement besoin de faire de grands schémas SQL, ce qui est le grand avantage de MySQL, mais le rend aussi plus compliqué à implémenter.
 
 Avantages de SQLite :
@@ -32,7 +34,7 @@ Avantages de SQLite :
 Inconvénients de SQLite :
 - Ne peut gérer qu’une seule connexion à la fois (on ne sera jamais connecter à plusieurs sur la DB de toute façon)
 - Les performances se dégradent lorsque la taille de la base de données augmente (notre DB ne sera pas gigantesque et ne devrait pas l'etre dans les années à venir)
-
+################
 
 Finalement, après discussion avec Mr noel à propos de notre utilisation de SQLite, celui ci nous a déconseiller de l'utiliser du à sa complexité de mise en production sans effaces les anciennes données. C'est pourquoi, nous allons donc finalement passer à MySql pour faire notre base de données. Celui ci est très pratique avec sa base de donnée relationnelle très efficace même si on à une légèrement perte en performance (qui ne sont pas importante pour un site web d'une petite entreprise). MySql va aussi apporter un système d'authentification ce que notre projet à besoin.
 
