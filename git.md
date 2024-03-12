@@ -5,3 +5,13 @@
 
 ```
 ## 1. Explication et justification du git workflow utilisé
+
+![image](https://github.com/ywsq/Projet-Dev3/assets/104975033/92b0c8b7-ca74-426a-8f5e-02e058a292dd)
+
+Nous avons décidé d'utiliser un workflow Git comprenant trois grandes branches : Main, Develop et Feature. Ce choix nous a été recommandé par M. Noël et M. Dubruille en raison de sa simplicité d'utilisation et de son efficacité pour ce type de projet, où nous constituons une petite équipe travaillant sur une longue durée.
+
+La branche Main servira à publier les versions stables du projet, prêtes à être présentées au client.
+
+La branche Develop constitue la branche principale à partir de laquelle nous créerons de nombreuses petites branches Features pour ajouter des fonctionnalités spécifiques. Une fois qu'une version stable est atteinte dans la branche Develop, nous la fusionnerons avec la branche Main.
+
+Les branches Features sont créées à partir de la branche Develop et sont utilisées pour ajouter de petites fonctionnalités avant de les intégrer dans la branche Develop.
