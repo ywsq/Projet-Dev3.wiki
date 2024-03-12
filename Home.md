@@ -30,5 +30,6 @@ Notre client est un CEO de trois magasin d’informatique, les services qu’ils
 * [Fichier de suivi](https://url_to_fill)
 * [Documentation de l'API](https://fastapi.tiangolo.com/)
 * [Vidéo de présentation du projet final](https://url_to_fill)
+* [Documentation React](https://react.dev/)
 * ...
 
