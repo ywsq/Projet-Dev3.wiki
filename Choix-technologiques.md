@@ -34,6 +34,9 @@ Inconvénients de SQLite :
 - Les performances se dégradent lorsque la taille de la base de données augmente (notre DB ne sera pas gigantesque et ne devrait pas l'etre dans les années à venir)
 
 
+Finalement, après discussion avec Mr noel à propos de notre utilisation de SQLite, celui ci nous a déconseiller de l'utiliser du à sa complexité de mise en production sans effaces les anciennes données. C'est pourquoi, nous allons donc finalement passer à MySql pour faire notre base de données. Celui ci est très pratique avec sa base de donnée relationnelle très efficace même si on à une légèrement perte en performance (qui ne sont pas importante pour un site web d'une petite entreprise). MySql va aussi apporter un système d'authentification ce que notre projet à besoin.
+
+
 # 3. Frontend
 
 React avec JSX
