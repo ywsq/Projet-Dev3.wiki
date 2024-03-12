@@ -15,7 +15,9 @@
 ```
 ## 1. Choix de conception pour l'API
 
+
 ## 2. Documentation de l'API
 _Lien vers la doc, ou directement la documentation_
+utiliser swagger
 
 ## 3. Outils utilisés pour développer et tester l'API 
