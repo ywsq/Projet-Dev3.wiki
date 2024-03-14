@@ -29,7 +29,7 @@ Fournir également (probablement dans le gestionnaire de tâches) avant d'implé
 
 # 1. Liste des US personnelles par étudiant avec les liens pour y accéder
 
-
+- Alex Laroy : [Implémentation d'un panier](https://github.com/users/ywsq/projects/1?pane=issue&itemId=54268431)
 
 
 
