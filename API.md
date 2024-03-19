@@ -14,10 +14,14 @@
 
 ```
 ## 1. Choix de conception pour l'API
+Pour l'API, nous avons décider d'utiliser node.JS avec express pour faire les différentes routes qui apporteront les informations de la base de donné. Cette API aura une documentation faire avec Swagger qui nous permet de fortement faciliter la création d'une documentation pour notre API et d'en même temps la tester.
+
+Pour la conception de API, nous aurons comme route de base API/.. Ensuite nous repartirons le tout en différentes sous chapitres du style API/client/.. API/commande/... .Pour finir, nous auront nos requtes finales du styles API/client/new?nom=..+....
 
 
 ## 2. Documentation de l'API
-_Lien vers la doc, ou directement la documentation_
-utiliser swagger
+pas encore disponible en ligne
+
 
 ## 3. Outils utilisés pour développer et tester l'API 
+Pour tester API, nous avons swagger qui nous permet de le faire de façon rapide et efficace
