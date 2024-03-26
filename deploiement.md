@@ -11,16 +11,16 @@
 
 ## 1. Choix du serveur d'hébergement
 
-[Présentation et justification du serveur choisi : configuration matérielle, prix, garanties fournies par le fournisseur, ...]
+Pour héberger notre serveur, nous avons utiliser le VPS OVH que l'ephec nous met actuellement à disposition, cette solution est fonctionnelle niveau puissant et couts. cela reviendrait à environs 15 euro par mois ce qui est un coup très raisonnable pour notre client 
+Le fait d'avoir le tout sur dans un data center certifie sa connectivité avec une infrastructure en cas de soucis,..
 
-## 2. Choix du serveur d'hébergement
+Une chose sur la quelle nous devons tout de même faire attention est de toujours garder une copie de ce qui se trouve sur notre VPS en cas de soucis de celui-ci.
 
-[Présentation et justification du serveur choisi : configuration matérielle, prix, garanties fournies par le fournisseur, ...]
+## 2. Technique de déploiement
 
-## 3. Technique de déploiement
+Pour déployer le tout, nous utilisons des docker pour pouvoir avoir plusieurs services qui tournes sur un seul serveur qui pourrait se connecter entre eux sans soucis. cela permet aussi de partager les ressources qui sont a notre disposition avec le VPS. 
 
-[Schéma + explication de la méthodologie de déploiement du code sur le serveur.  Quand le code est-il déployé/mis à jour?  Quelles sont les étapes?  Les outils utilisés?  Avez-vous mis de l'automatisation en place? ]
+## 3. Automatisation (CI/CD)
 
-## 4. Automatisation (CI/CD)
-
+Nous avons tenter de commencer cela, mais sans succès malheureusement pour le moment.
 
