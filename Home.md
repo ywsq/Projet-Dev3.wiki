@@ -5,7 +5,7 @@
 Nom | Pseudo Github | US personnelle décrite | US personelle implémentée 
 --- | ------------- | ---------- | -------------- 
 [gaetan carbonnelle] | [gaggaetan] | [Lien US] | [Lien US] 
-[Alex Laroy] | [4lex42] | [Lien US](https://github.com/users/ywsq/projects/1/views/1?pane=issue&itemId=54268431) | [Lien US] 
+[Alex Laroy] | [4lex42] | [Lien US](https://github.com/users/ywsq/projects/1/views/1?pane=issue&itemId=54268431) | [Lien US](https://ephec.sharepoint.com/sites/DEV3246/_layouts/15/stream.aspx?id=%2Fsites%2FDEV3246%2FDocuments%20partages%2FGeneral%2FRecordings%2FNouvelle%20r%C3%A9union%20de%20canal%2D20240402%5F133345%2DEnregistrement%20de%20la%20r%C3%A9union%2Emp4&referrer=StreamWebApp%2EWeb&referrerScenario=AddressBarCopiedShareExpTreatment%2Eview) 
 [Yassa Wasiq] | [ywsq] | [Lien US] | [Lien US] 
 
 
