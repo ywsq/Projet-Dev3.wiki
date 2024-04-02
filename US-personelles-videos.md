@@ -17,6 +17,6 @@ Elle doit contenir dans cet ordre :
 (selon les cas : schémas techniques, fonctionnement et code frontend et backend, api utilisée, utilisation base de données, logique réseau, configuration, etc…)
 6) montrer et expliquer ce qui a été mis en place pour tester
 
-# 1. Liens vers les vidéos[ici](https://ephec.sharepoint.com/:v:/s/enregistrement796/EWX7dMaShppEoUVJjI0Gu8wB1SguATOcaIVHRyF5Cm8ncQ?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJTdHJlYW1XZWJBcHAiLCJyZWZlcnJhbFZpZXciOiJTaGFyZURpYWxvZy1MaW5rIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXcifX0%3D&e=gwN2SR) personnelles
+# 1. Liens vers les vidéos personnelles
 
-gaetan : 
+gaetan : [ici](https://ephec.sharepoint.com/:v:/s/enregistrement796/EWX7dMaShppEoUVJjI0Gu8wB1SguATOcaIVHRyF5Cm8ncQ?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJTdHJlYW1XZWJBcHAiLCJyZWZlcnJhbFZpZXciOiJTaGFyZURpYWxvZy1MaW5rIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXcifX0%3D&e=gwN2SR)
