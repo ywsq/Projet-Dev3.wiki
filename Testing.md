@@ -21,7 +21,7 @@ INDIVIDUEL
 
 # 1. Présentation globale des tests
 
-[Méthodologie globale, liste des types de test (unitaire, intégration, ...), et pour chacun, quelle technologie de test a été utilisée + justification]
+Pour les test, nous avons utiliser jest qui est un outils très rapide à implémenter et à prendre en main. c'est Alex et Gaetan qui se sont concentrer sur leur créations. tandis que Yassa continuait à développer le site web.
 
 # 2. Tests effectués
 
@@ -38,9 +38,11 @@ INDIVIDUEL
 - si cela est relevant, l'étudiant qui a mis en place le système permettant d'effectuer les tests.
 ]
 
+Actuellement, nous nous concentrons sur la compréhension de Jest pour l'utiliser avec React, et nous avons déjà commencé à implémenter quelques tests unitaires. Nous en sommes pour le moment au début de leur mise en place, avec environ une quinzaine de tests développés, mais nous cherchons encore à rendre les tests dynamiques en lien avec la page que nous développons
+
 ## 2.2 Tests d'intégration et Tests d'API : Outils et Bilan 
 
-[Idem]
+L'objectif est de tester le fonctionnement du changement de page sur la bannière.
 
 
 ## 2.3 Tests end-to-end : Bilan 
@@ -53,17 +55,17 @@ INDIVIDUEL
 
 # 4. Tests individuels (a priori pour US personnelles)
 
-## 4.1 Etudiant 1
+## 4.1 Etudiant gaêtan
 
-_[Bilan personnel de la réalisation des tests, ce que l'étudiant a testé.]_
+J'ai commencer par développer quelques testes pour ensuite tenter de rendre l'affichage de la page de test dynamique en fonction du code qui m'a pris du temps et sans réussite.
 
-_[Lien vers le code de test produit par l'étudiant]_
+## 4.2 Etudiant 2 alex
 
-_[Nombre de tests réalisés, avec des Tableaux de valeurs input/output utilisés pour comprendre la philosophie des tests]_
+Mes test fonctionne sans soucis, ces test m'ont permis de trouver une faille dans mon code que j'ai donc pu régler
 
-## 4.2 Etudiant 2
+## 4.3 Etudiant Yassa
 
-## 4.3 Etudiant 3
+Je me suis actuellement concentrer sur le reste du code de l'application et je ferais mes test plus tard
 
 ## 4.4 Etudiant 4
 
