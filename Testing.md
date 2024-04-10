@@ -42,12 +42,12 @@ Actuellement, nous nous concentrons sur la compréhension de Jest pour l'utilise
 
 ## 2.2 Tests d'intégration et Tests d'API : Outils et Bilan 
 
-L'objectif est de tester le fonctionnement du changement de page sur la bannière.
+Test API : [ici](https://app.getpostman.com/join-team?invite_code=a45363ad5c95534e175b3ff224c85228&target_code=a68773d9cbebfa7dfe0892bc9e1f89f7)
 
 
 ## 2.3 Tests end-to-end : Bilan 
 
-[Idem] 
+L'objectif est de tester le fonctionnement du changement de page sur la bannière.
 
 # 3. Rapport de test et interprétation
 
