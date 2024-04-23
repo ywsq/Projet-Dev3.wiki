@@ -4,7 +4,7 @@ Pour Dimanche 28/04
 
 Pour après les vacances
 * créer des panier pour chaque client ()
-* traquer les ordre de chaque client (mise en page)
+* traquer les commandes de chaque client (mise en page)
 * finir page acceptation avec 3 ... qui servent à rien
 * pouvoir ajouter des produits au panier pour chaque client personnellement
 * ajouter des filtres cohérents pour chaque liste sur le site
@@ -15,3 +15,9 @@ Pour après les vacances
 * éviter les injection SQL (à check)
 * faire test à une personne pour avoir son avis
 * finaliser le captcha au login
+* remetre les tests à jours
+
+
+Apres vacances
+* Tester site avec outils extérieurs (sécu)
+* Check avec le cours de dev3, ce qu'on doit bien faire sécu,...
