@@ -23,34 +23,33 @@ ASPECTS LEGAUX
 
 ## 1.1 Biens à protéger
 
-[Quels sont les éléments importants qu'il faut absolument sécuriser? Pourquoi? Réfléchissez chaque fois en termes de disponibilité/confidentialité/intégrité.  Vous devriez au minimum aborder : 
-- Le code, 
-- la DB
-- et le serveur. ]
+Dans notre projet, nous avons remarquer qu'il faut protéger 2 infrastructures : la DB avec toutes ses information sensible et aussi le panel admin avec ses requetés SQL qui sont utiliser pour gérer les utilisateurs.
 
 ## 1.2 Risques
 
-[Pour chaque élément, indiquez : 
-  - quelles menaces risquent de l'impacter, 
-  - avec quelle probabilité 
-  - et quel impact de l'attaque qui résulterait de cette menace.  
+Pour la DB, Nous avons le risque que toutes nos informations personnelles de nos client et nos prix,.. soit diffusé
+Pour les routes que l'admin est le seul à avoir accès, cela permettrait d'avoir accès à tout ce que l'administration peut faire (par exemple modifier les autorisation des clients)
 
-Classez ces menaces en fonction du risque.]
 
 ## 1.3 Contre-mesures
 
-[Pour chaque menace identifiée plus haut, quelle(s) contre-mesure(s) pourrait-on mettre en place?  Indiquez si vous l'avez implémentée ou non, et si oui : comment?  Décrivez brièvement les configurations mises en place.]
+Comme contre mesure pour la protection de la DB, nous avons fait en sorte que le lien entre le back end et celle ci se fait en locahost pour éviter que son accessibilité soit public.
+Comme contre mesure pour les routes privé que seul l'admin peut avoir accès, nous utilisons des Token
+
 
 ## 1.4 Suivi de la sécurisation
 
 [Au quotidien, comment s'assurer que l'application n'est pas compromise?  Où trouver des informations (logs, monitoring, ...) Qui s'occuperait potentiellement de la surveillance et de la maintenance? Quel est votre interprétation des résultats et quelles mesures ont alors été mises en place ?]
 
 ## 1.5 Diagramme de flux de données
+![Schemas réseau project WEB](https://github.com/ywsq/Projet-Dev3/assets/104975033/9bc9b45f-d7d2-4788-a1b1-6b9a3bf42c0f)
 
 
 # 2. Sécurisation
 
-[Tout ce qui a été mis en place pour sécuriser l'application, le serveur, la DB, ... ]
+Nous avons une connexion avec des token pour se connecter à certaines page web
+Le site est en https pour la confidentialité des données en ligne.
+l'API se connecte à la DB en localhost
 
 # 3. Validation de la sécurité
 
