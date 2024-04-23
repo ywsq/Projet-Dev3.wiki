@@ -20,4 +20,4 @@ Pour après les vacances
 
 Apres vacances
 * Tester site avec outils extérieurs (sécu)
-* Check avec le cours de dev3, ce qu'on doit bien faire sécu,...
+* Check avec le cours de dev3, ce qu'on doit bien faire sécu, optimisation,..
