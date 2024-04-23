@@ -3,9 +3,14 @@ Pour Dimanche 28/04
 * Relier le panier de la personne avec le Token
 
 Pour après les vacances
-* créer des pannier pour chaque clien ()
-* traquer les order de chaque client (mise en page)
-* ajouter au panier pour chaque client peronnellement
-* ajouter des filtres coherents pour chaque liste sur le site
-* avoir une headbar cohérente uen fois connecter (meme que les visiters + pannier + prix des produits)
+* créer des panier pour chaque client ()
+* traquer les ordre de chaque client (mise en page)
+* finir page acceptation avec 3 ... qui servent à rien
+* pouvoir ajouter des produits au panier pour chaque client personnellement
+* ajouter des filtres cohérents pour chaque liste sur le site
+* avoir une headbar cohérente une fois connecter (même que les visiteurs + panier + prix des produits)
 * un visiteur ne peut pas voir les prix
+* Rajouter des page bateaux à tout les liens qui sont sur les pages
+* faire en sorte que les requetes API de l'admin ne soit pas possible sans son token
+* éviter les injection SQL (à check)
+* faire test à une personne pour avoir son avis
