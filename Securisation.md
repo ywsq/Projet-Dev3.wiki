@@ -70,6 +70,13 @@ l'API se connecte à la DB en localhost
 [D'après vous, est-ce que la sécurisation mise en place est suffisante? Pourquoi? Quelles sont les limites ? Et les améliorations à envisager ?]
 
 
+# sécurité mise en place
+* Dite en HTTPS
+* Liason entre API et DB en locahost
+* Utilisation token pour se connecter sur certaines pages
+* cryptage des password dans la DB
+
+
 
 
 
