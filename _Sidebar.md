@@ -31,6 +31,8 @@
 
 9. [Mesures de sécurité](https://github.com/ywsq/Projet-Dev3/wiki/Securisation)
 
+9.5 [à faire pendant Blocus](https://github.com/ywsq/Projet-Dev3/wiki/à-faire-pendant-Blocus)
+
 10. [Bilan du projet](https://github.com/ywsq/Projet-Dev3/wiki/Bilan-du-projet)
 
-11. [Bibliographie](https://github.com/ywsq/Projet-Dev3/wiki/Bibliographie)
+11. [Bibliographie](https://github.com/ywsq/Projet-Dev3/wiki/Bibliographie)µ
