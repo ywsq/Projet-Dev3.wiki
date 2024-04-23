@@ -14,3 +14,4 @@ Pour après les vacances
 * faire en sorte que les requetes API de l'admin ne soit pas possible sans son token
 * éviter les injection SQL (à check)
 * faire test à une personne pour avoir son avis
+* finaliser le captcha au login
