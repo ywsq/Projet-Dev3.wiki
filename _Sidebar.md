@@ -35,4 +35,4 @@
 
 10. [Bilan du projet](https://github.com/ywsq/Projet-Dev3/wiki/Bilan-du-projet)
 
-11. [Bibliographie](https://github.com/ywsq/Projet-Dev3/wiki/Bibliographie)µ
+11. [Bibliographie](https://github.com/ywsq/Projet-Dev3/wiki/Bibliographie)
