@@ -17,6 +17,7 @@ Pour après les vacances
 * faire test à une personne pour avoir son avis
 * finaliser le captcha au login
 * remetre les tests à jours
+* ajouter token unique pour amdin
 
 
 Apres vacances
