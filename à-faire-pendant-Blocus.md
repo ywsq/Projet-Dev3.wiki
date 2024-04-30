@@ -13,7 +13,7 @@ Pour après les vacances
 * un visiteur ne peut pas voir les prix
 * Rajouter des page bateaux à tout les liens qui sont sur les pages
 * faire en sorte que les requetes API de l'admin ne soit pas possible sans son token
-* éviter les injection SQL (à check)
+* éviter les injection SQL (pas possible dans notre càs)**(gaetan) ✓**
 * faire test à une personne pour avoir son avis
 * finaliser le captcha au login
 * remetre les tests à jours
