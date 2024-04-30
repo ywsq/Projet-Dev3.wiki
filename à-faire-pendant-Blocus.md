@@ -1,13 +1,13 @@
 Pour Dimanche 28/04
-* Faire fonctionner l'authentification par token (gaetan) ✓
-* Relier le panier de la personne avec le Token (gaetan) ✓
+* Faire fonctionner l'authentification par token **(gaetan) ✓**
+* Relier le panier de la personne avec le Token **(gaetan) ✓**
 
 Pour après les vacances
-* créer des panier pour chaque client (gaetan) ✓
-* réorganiser API (gaetan) ✓
+* créer des panier pour chaque client **(gaetan) ✓**
+* réorganiser API **(gaetan) ✓**
 * traquer les commandes de chaque client (mise en page)
 * finir page acceptation avec 3 ... qui servent à rien
-* pouvoir ajouter des produits au panier pour chaque client personnellement
+* pouvoir ajouter des produits au panier pour chaque client personnellement **(gaetan) ✓**
 * ajouter des filtres cohérents pour chaque liste sur le site
 * avoir une headbar cohérente une fois connecter (même que les visiteurs + panier + prix des produits)
 * un visiteur ne peut pas voir les prix
