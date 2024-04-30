@@ -1,9 +1,9 @@
 Pour Dimanche 28/04
-* Faire fonctionner l'authentification par token
-* Relier le panier de la personne avec le Token
+* Faire fonctionner l'authentification par token ✓
+* Relier le panier de la personne avec le Token ✓
 
 Pour après les vacances
-* créer des panier pour chaque client ()
+* créer des panier pour chaque client ✓
 * traquer les commandes de chaque client (mise en page)
 * finir page acceptation avec 3 ... qui servent à rien
 * pouvoir ajouter des produits au panier pour chaque client personnellement
