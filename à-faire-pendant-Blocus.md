@@ -5,7 +5,7 @@ Pour Dimanche 28/04
 Pour après les vacances
 * créer des panier pour chaque client **(gaetan) ✓**
 * réorganiser API **(gaetan) ✓**
-* traquer les commandes de chaque client (mise en page)
+* traquer les commandes de chaque client (mise en page) **(alex) ✓**
 * finir page acceptation avec 3 ... qui servent à rien
 * pouvoir ajouter des produits au panier pour chaque client personnellement **(gaetan) ✓**
 * ajouter des filtres cohérents pour chaque liste sur le site
