@@ -10,7 +10,7 @@ Pour après les vacances
 * pouvoir ajouter des produits au panier pour chaque client personnellement **(gaetan) ✓**
 * ajouter des filtres cohérents pour chaque liste sur le site
 * avoir une headbar cohérente une fois connecter (même que les visiteurs + panier + prix des produits) **(alex) ✓**
-* un visiteur ne peut pas voir les prix
+* un visiteur ne peut pas voir les prix **(alex) ✓**
 * Rajouter des page bateaux à tout les liens qui sont sur les pages
 * faire en sorte que les requetes API de l'admin ne soit pas possible sans son token
 * éviter les injection SQL (pas possible dans notre càs) **(gaetan) ✓**
