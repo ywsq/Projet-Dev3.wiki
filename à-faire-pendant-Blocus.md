@@ -12,12 +12,14 @@ Pour après les vacances
 * avoir une headbar cohérente une fois connecter (même que les visiteurs + panier + prix des produits) **(alex) ✓**
 * un visiteur ne peut pas voir les prix **(alex) ✓**
 * Rajouter des page bateaux à tout les liens qui sont sur les pages
-* faire en sorte que les requetes API de l'admin ne soit pas possible sans son token
-* éviter les injection SQL (pas possible dans notre càs) **(gaetan) ✓**
+* faire en sorte que les requetes API de l'admin ne soit pas possible sans son token **(alex) ✓**
+* corriger les décimales du panier **(alex) ✓**
+* éviter les injection SQL (pas possible dans notre cas) **(gaetan) ✓**
 * faire test à une personne pour avoir son avis
 * finaliser le captcha au login
 * remetre les tests à jours
 * ajouter token unique pour amdin
+* rajouter des images pour tous les articles
 
 
 Apres vacances
