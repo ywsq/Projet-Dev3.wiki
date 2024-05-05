@@ -16,7 +16,7 @@ Pour après les vacances
 * corriger les décimales du panier **(alex) ✓**
 * éviter les injection SQL (pas possible dans notre cas) **(gaetan) ✓**
 * faire test à une personne pour avoir son avis
-* finaliser le captcha au login
+* mettre à jours le wiki github
 * remetre les tests à jours
 * ajouter token unique pour amdin
 * rajouter des images pour tous les articles
