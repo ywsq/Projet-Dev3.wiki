@@ -21,15 +21,16 @@ Pour après les vacances
 
 
 Apres vacances
-* Tester site avec outils extérieurs (sécu)
-* requete vers API sont que accepter depuis le site (sécu)
-* un peu d'optimisation (images)
-* mettre à jours le wiki github
-* remettre les tests à jours
+* Tester site avec outils extérieurs (sécu) (gaetan)
+* requete vers API sont que accepter depuis le site (sécu) (gaetan)
+* un peu d'optimisation (images) (gaetan)
+* mettre à jours le wiki github (gaetan 4/5/6/7/8/9 & yassa 1/2/3)
+* remettre les tests à jours (alex & gaetan)
 * faire un power point pour présenter le tout
 * faire une vidéo du projet
-* rendre tout le code plus propre si pas
-* régler les quelques petit soucis
-* un bon tri
-* super admin
-* seul l'admin 
+* rendre tout le code plus propre si pas (linter) (alex)
+* régler les quelques petit soucis + code clair (alex)
+* un bon tri/filtres/pagination (yassa)
+* super admin (alex)
+* postman (yassa)
+* envoyer mail (gaetan)
