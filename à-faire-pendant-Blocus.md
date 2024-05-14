@@ -8,7 +8,6 @@ Pour après les vacances
 * traquer les commandes de chaque client (mise en page) **(alex) ✓**
 * finir page acceptation avec 3 ... qui servent à rien **(yassa) ✓**
 * pouvoir ajouter des produits au panier pour chaque client personnellement **(gaetan) ✓**
-* ajouter des filtres cohérents pour chaque liste sur le site
 * avoir une headbar cohérente une fois connecter (même que les visiteurs + panier + prix des produits) **(alex) ✓**
 * un visiteur ne peut pas voir les prix **(alex) ✓**
 * Rajouter des page bateaux à tout les liens qui sont sur les pages **(yassa) ✓**
@@ -17,12 +16,13 @@ Pour après les vacances
 * éviter les injection SQL (pas possible dans notre cas) **(gaetan) ✓**
 * faire test à une personne pour avoir son avis **(yassa) ✓**
 * faire des ajouts depuis la page admin **(yassa) ✓** 
-* mettre à jours le wiki github
-* remetre les tests à jours
 * ajouter token unique pour amdin
-* rajouter des images pour tous les articles
+* rajouter des images pour certains articles **(yassa) ✓**
 
 
 Apres vacances
 * Tester site avec outils extérieurs (sécu)
-* Check avec le cours de dev3, ce qu'on doit bien faire sécu, optimisation,..
+* requete vers API sont que accepter depuis le site (sécu)
+* un peu d'optimisation (images)
+* mettre à jours le wiki github
+* remettre les tests à jours
