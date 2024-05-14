@@ -30,3 +30,4 @@ Apres vacances
 * faire une vidéo du projet
 * rendre tout le code plus propre si pas
 * régler les quelques petit soucis
+* seul l'admin 
