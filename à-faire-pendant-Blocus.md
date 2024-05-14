@@ -26,3 +26,7 @@ Apres vacances
 * un peu d'optimisation (images)
 * mettre à jours le wiki github
 * remettre les tests à jours
+* faire un power point pour présenter le tout
+* faire une vidéo du projet
+* rendre tout le code plus propre si pas
+* régler les quelques petit soucis
