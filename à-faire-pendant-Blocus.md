@@ -16,7 +16,6 @@ Pour après les vacances
 * éviter les injection SQL (pas possible dans notre cas) **(gaetan) ✓**
 * faire test à une personne pour avoir son avis **(yassa) ✓**
 * faire des ajouts depuis la page admin **(yassa) ✓** 
-* ajouter token unique pour amdin
 * rajouter des images pour certains articles **(yassa) ✓**
 
 
