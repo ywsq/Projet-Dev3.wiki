@@ -28,7 +28,7 @@ Apres vacances
 * remettre les tests à jours (alex & gaetan)
 * faire un power point pour présenter le tout
 * faire une vidéo du projet
-* rendre tout le code plus propre(ajouter des try/ réponse avec  des code erreurs logique lors des requtes vers la DB dans tout API) si pas (linter) (alex)
+* rendre tout le code plus propre(ajouter des try/ réponse avec  des code erreurs logique lors des requtes vers la DB dans tout API) si pas (linter) (alex) ✓
 * régler les quelques petit soucis + code clair (alex)
 * un bon tri/filtres/pagination (yassa)
 * super admin (alex) ✓
