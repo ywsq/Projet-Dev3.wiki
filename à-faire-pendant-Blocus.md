@@ -32,4 +32,4 @@ Apres vacances
 * un bon tri/filtres/pagination **(yassa)**
 * super admin **(alex) ✓**
 * postman **(yassa)**
-* envoyer mail **(gaetan)**
+* envoyer mail **(gaetan) ✓**
