@@ -75,6 +75,7 @@ l'API se connecte à la DB en localhost
 * Liason entre API et DB en locahost
 * Utilisation token pour se connecter sur certaines pages
 * cryptage des password dans la DB
+* origine des requetés ne peuvent qu'être de la page web
 
 
 
