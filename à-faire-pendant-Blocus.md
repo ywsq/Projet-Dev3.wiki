@@ -31,5 +31,5 @@ Apres vacances
 * régler les quelques petit soucis + code clair **(alex) ✓**
 * un bon tri/filtres/pagination **(yassa)**
 * super admin **(alex) ✓**
-* postman **(yassa)**
 * envoyer mail **(gaetan) ✓**
+* check commentaire tous correct
