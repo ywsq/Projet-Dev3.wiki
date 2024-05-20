@@ -21,6 +21,6 @@ Elle doit contenir dans cet ordre :
 
 gaetan : [ici](https://ephec.sharepoint.com/:v:/s/enregistrement796/EWX7dMaShppEoUVJjI0Gu8wB1SguATOcaIVHRyF5Cm8ncQ?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJTdHJlYW1XZWJBcHAiLCJyZWZlcnJhbFZpZXciOiJTaGFyZURpYWxvZy1MaW5rIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXcifX0%3D&e=gwN2SR)
 
-Alex : [ici](https://ephec.sharepoint.com/sites/DEV3246/_layouts/15/stream.aspx?id=%2Fsites%2FDEV3246%2FDocuments%20partages%2FGeneral%2FRecordings%2FNouvelle%20r%C3%A9union%20de%20canal%2D20240402%5F133345%2DEnregistrement%20de%20la%20r%C3%A9union%2Emp4&referrer=StreamWebApp%2EWeb&referrerScenario=AddressBarCopiedShareExpTreatment%2Eview)
+Alex : [ici](https://ephec.sharepoint.com/:v:/r/sites/DEV3246/Documents%20partages/General/Recordings/Nouvelle%20r%C3%A9union%20de%20canal-20240402_133345-Enregistrement%20de%20la%20r%C3%A9union.mp4?csf=1&web=1&e=L3yoml&nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJTdHJlYW1XZWJBcHAiLCJyZWZlcnJhbFZpZXciOiJTaGFyZURpYWxvZy1MaW5rIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXcifX0%3D)
 
 Yassa : [ici](https://ephec.sharepoint.com/sites/DEV3108/Documents%20partages/General/Recordings/Nouvelle%20r%C3%A9union%20de%20canal-20240402_134639-Enregistrement%20de%20la%20r%C3%A9union.mp4?web=1&referrer=Teams.TEAMS-ELECTRON&referrerScenario=MeetingChicletGetLink.view.view)
