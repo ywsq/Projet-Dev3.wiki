@@ -14,14 +14,15 @@
 
 ```
 ## 1. Choix de conception pour l'API
-Pour l'API, nous avons décider d'utiliser node.JS avec express pour faire les différentes routes qui apporteront les informations de la base de donné. Cette API aura une documentation faire avec Swagger qui nous permet de fortement faciliter la création d'une documentation pour notre API et d'en même temps la tester.
+Pour l'API, nous avons décidé d'utiliser Node.js avec Express pour créer les différentes routes qui fourniront les informations de la base de données. Nous avons opté pour Express en raison de sa syntaxe minimale et très flexible, ainsi que de sa popularité dans le monde professionnel, ce qui est un point important pour nous.
 
-Pour la conception de API, nous aurons comme route de base API/.. Ensuite nous repartirons le tout en différentes sous chapitres du style API/client/.. API/commande/... .Pour finir, nous auront nos requtes finales du styles API/client/new?nom=..+....
+Concernant la conception de l'API, nous aurons une route de base `/api/..`. Ensuite, nous organiserons les différentes routes en trois catégories : premièrement, celles auxquelles tout le monde doit avoir accès pour afficher les produits vitrine (`/api/article`) et pour se connecter à notre compte (`/api/client`). Deuxièmement, les requêtes auxquelles seul un client connecté peut accéder, par exemple pour interagir avec son panier (`/api/cart`) ou ses commandes (`/api/order`). Enfin, nous avons les routes destinées à l'administration, auxquelles seul l'administrateur a accès (`/api/admin/manage-orders` & `/api/admin/manage-accounts`).
 
 
 ## 2. Documentation de l'API
-pas encore disponible en ligne
+
+"Pour documenter notre API, nous utiliserons Swagger, qui permet de créer automatiquement une page regroupant toutes les routes disponibles dans l'API et d'y inscrire leur documentation.
 
 
 ## 3. Outils utilisés pour développer et tester l'API 
-Pour tester API, nous avons swagger qui nous permet de le faire de façon rapide et efficace
+Pour tester notre API, nous utiliserons Postman pour automatiser les tests, ce qui nous permettra d'effectuer des tests API de manière rapide et efficace. Nous en parlerons également plus en détail dans la section sur les tests.
