@@ -23,23 +23,19 @@ ASPECTS LEGAUX
 
 ## 1.1 Biens à protéger
 
-Dans notre projet, nous avons remarquer qu'il faut protéger 2 infrastructures : la DB avec toutes ses information sensible et aussi le panel admin avec ses requetés SQL qui sont utiliser pour gérer les utilisateurs.
+Dans notre projet, nous avons remarqué que nous avions deux infrastructures à protéger de manière importante : la base de données avec toutes ses informations sensibles, et également le panneau d'administration avec ses requêtes SQL utilisées pour gérer les utilisateurs. Les deux infrastructures ont un point commun, qui est la sécurisation de l'API.
 
 ## 1.2 Risques
 
-Pour la DB, Nous avons le risque que toutes nos informations personnelles de nos client et nos prix,.. soit diffusé
-Pour les routes que l'admin est le seul à avoir accès, cela permettrait d'avoir accès à tout ce que l'administration peut faire (par exemple modifier les autorisation des clients)
+Pour la base de données, nous devons prendre en compte le risque potentiel de fuite de toutes les informations personnelles de nos clients ainsi que nos prix, etc. Une perte de ces informations serait catastrophique pour notre client.
+
+Certaines routes de l'API permettent de modifier beaucoup trop de choses depuis le panel d'administration, normalemnt seul l'administrateur est censé y avoir accès (on peut par exemple y modifier les autorisations des clients, ajouter une nouvelle commande, client,..).
 
 
 ## 1.3 Contre-mesures
 
-Comme contre mesure pour la protection de la DB, nous avons fait en sorte que le lien entre le back end et celle ci se fait en locahost pour éviter que son accessibilité soit public.
-Comme contre mesure pour les routes privé que seul l'admin peut avoir accès, nous utilisons des Token
+Comme contre-mesure pour mieux gérer l'accessibilité à la base de données, nous la faisons communiquer en local avec l'API. Du point de vue de l'API, afin d'éviter que tout le monde puisse avoir accès à toutes les requêtes, de nombreuses requêtes nécessitent un jeton d'accès obtenu une fois connecté. De plus, les requêtes auxquelles seul l'administrateur est censé avoir accès vérifient que le jeton appartient bien à celui-ci.
 
-
-## 1.4 Suivi de la sécurisation
-
-[Au quotidien, comment s'assurer que l'application n'est pas compromise?  Où trouver des informations (logs, monitoring, ...) Qui s'occuperait potentiellement de la surveillance et de la maintenance? Quel est votre interprétation des résultats et quelles mesures ont alors été mises en place ?]
 
 ## 1.5 Diagramme de flux de données
 ![Schemas réseau project WEB](https://github.com/ywsq/Projet-Dev3/assets/104975033/9bc9b45f-d7d2-4788-a1b1-6b9a3bf42c0f)
@@ -47,35 +43,35 @@ Comme contre mesure pour les routes privé que seul l'admin peut avoir accès, n
 
 # 2. Sécurisation
 
-Nous avons une connexion avec des token pour se connecter à certaines page web
-Le site est en https pour la confidentialité des données en ligne.
-l'API se connecte à la DB en localhost
+En termes de sécurisation du site, nous avons également utilisé HTTPS pour chiffrer nos mots de passe de bout en bout. Nous avons crypté les mots de passe dans la base de données afin de prévenir leur fuite en cas de violation de la base de données. De plus, nous avons configuré l'API pour n'accepter que les requêtes provenant du domaine du site web, afin d'éviter que des requêtes puissent être lancées directement vers l'API.
 
 # 3. Validation de la sécurité
 
-[Avez-vous utilisé des outils de vérification de la sécurité de votre application?  Ou avez-vous demandé ou effectué un "pentest" de votre application, par ex. avec un autre groupe? ] 
+Avez-vous demandé ou effectué un "pentest" de votre application, par ex. avec un autre groupe?
+
+Oui, nous avons eu Pierre-louis (un élevé de 2eme) qui à tente lors de quelques temps de midi à s'amuser à tente de trouver de faille dans l'accès de ressource, il a heureusement pas pu y arriver grâce à nos protection mise en place mais il nous à tout de même aider à avoir une vue plus neuve sur la sécurisation de API et de ses vulnérabilités possible que nous avons ensuite patché.
+
+Nous avons aussi tester la capacité de charge de notre site avec locust.io mais on en parle dans la partie 9.1 autres
+
 
 # 4. Cadre légal
 
 ## 4.1 Contraintes légales
 
-[Présentation des contraintes légales s'appliquant à votre application]
+Dans notre projet qui est un site vitrine et d'achat en ligne, le cadre légal est très important et peut vitre être complique à comprendre. Ces contraintes vont surtout sur dérouler dans la partie commande, livraison, tiquait de commande, N° d'entreprise,.. .Mais heureusement, nous n'avons pas du nous soucies de cela car cela consterne la partie du site web que nous n'avons pas développé, la partie commande, payement, livraison,..
 
-## 4.2 Mise en oeuvre de ces contraintes
-
-[Explication de ce qui a été mis en place pour respecter le cadre légal dans le cadre de ce projet]
 
 # 5. Bilan et Limites
 
-[D'après vous, est-ce que la sécurisation mise en place est suffisante? Pourquoi? Quelles sont les limites ? Et les améliorations à envisager ?]
+En bilan de la sécurisation de notre site, nous dirions qu'actuellement, nous sommes protégés contre la plupart des attaques génériques. Cependant, après des recherches approfondies dans le site web et son code, il est probable que l'on trouverait encore quelques failles bien connue du publique. Ceci est en partie dû à notre capacité à analyser notre code avec un regard critique envers la sécurité, ce qui est arrivé très tard dans le projet (Semaine 8/9) du aux cours qui nous ont sensibilisés à cela et appris comment nous protéger en même temps. Dans les limites de notre site, nous n'avons par exemple actuellement aucune solution à une attaque par déni de service distribué (DDoS) sur notre site web.
 
 
-# sécurité mise en place
-* Dite en HTTPS
-* Liason entre API et DB en locahost
+# Sécurité mise en place
+* Site en HTTPS
+* Liason entre API et DB en locahost (DB pas joignable ne ligne)
 * Utilisation token pour se connecter sur certaines pages
-* cryptage des password dans la DB
-* origine des requetés ne peuvent qu'être de la page web
+* Cryptage des password dans la DB
+* L'origine des requetés ne peuvent qu'être de la page web elle même ce qui évité des requetés vers API directe.
 
 
 
