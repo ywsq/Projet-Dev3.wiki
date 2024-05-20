@@ -70,4 +70,5 @@ _[+ analyse réflexive : Qu'avez-vous pensé de l'investissement en temps ? Comm
 _[Ne pas oublier de remettre le formulaire individuel qui fera office de rapport individuel.]_
 
 **Alex**
+
 J'ai apprécié travailler sur ce projet. En effet, il m'a permis d'apprendre beaucoup de matière et de comprendre mieux les points de matière vus en cours théorique. De plus, ça m'a permis d'améliorer mes compétence en gestion de temps et travail de groupe pour que je puisse travailler avec plus d'efficacité sur mes futur projets. Ce projet sera donc une étape importante de mon parcours scolaire.
