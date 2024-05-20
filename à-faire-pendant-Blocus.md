@@ -23,7 +23,7 @@ Apres vacances
 * Tester site avec outils extérieurs (sécu) **(gaetan)**
 * requete vers API sont que accepter depuis le site (sécu) **(gaetan) ✓**
 * Un peu d'optimisation (images) **(gaetan) ✓**
-* mettre à jours le wiki github **(gaetan 4/5/6/7/8/9 & yassa 1/2/3 & alex BILAN)**
+* mettre à jours le wiki github **(gaetan 4✓/5✓/6/7/8/9 & yassa 1/2/3 & alex BILAN)**
 * remettre les tests à jours **(alex & gaetan ✓)**
 * faire un power point pour présenter le tout
 * faire une vidéo du projet
