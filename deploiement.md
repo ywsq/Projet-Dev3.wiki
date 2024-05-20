@@ -6,21 +6,18 @@
 + Le groupe présente sur le wiki le choix qui a été posé pour héberger l'application web : fournisseur, configuration matérielle, prix, garantie, plateforme logicielle, …
 + Le groupe présente sur le wiki la configuration du serveur utilisée et la justifie. 
 + Les étudiants présentent sur le wiki la manière dont le code est déployé en production : moment, étapes, outils et protocoles utilisés, …  
-+ Le groupe explique dans le wiki l'automatisation (CI/CD) qui aurait été mis en place.
 ```
 
 ## 1. Choix du serveur d'hébergement
 
-Pour héberger notre serveur, nous avons utiliser le VPS OVH que l'ephec nous met actuellement à disposition, cette solution est fonctionnelle niveau puissant et couts. cela reviendrait à environs 15 euro par mois ce qui est un coup très raisonnable pour notre client 
-Le fait d'avoir le tout sur dans un data center certifie sa connectivité avec une infrastructure en cas de soucis,..
+Pour héberger notre serveur, nous avons utilisé le VPS OVH mis à notre disposition par l'EPHEC. Cette solution est fonctionnelle et serait identique à celle que le client utiliserait plus tard, grâce à son faible coût mensuel, qui s'élève à environ 15 euros. C'est un coût très raisonnable. Actuellement la sécurisation de celui ci (fire-wall/non-super-user) est déjà mise en place et devra être installer sur le futur serveur du client.
 
-Une chose sur la quelle nous devons tout de même faire attention est de toujours garder une copie de ce qui se trouve sur notre VPS en cas de soucis de celui-ci.
+Le fait d'avoir notre serveur dans un data center certifie sa connectivité avec une infrastructure en cas de problème.
+
+Cependant, nous devons tout de même prendre des précautions et garder une copie de ce qui se trouve sur notre VPS en cas de dysfonctionnement de celui-ci. C'est pourquoi nous utiliserons un service cloud chez un autre hébergeur pour sauvegarder une copie de la base de données en cas de problème
 
 ## 2. Technique de déploiement
 
-Pour déployer le tout, nous utilisons des docker pour pouvoir avoir plusieurs services qui tournes sur un seul serveur qui pourrait se connecter entre eux sans soucis. cela permet aussi de partager les ressources qui sont a notre disposition avec le VPS. 
+Pour déployer l'ensemble, nous utilisons GitHub pour déployer la nouvelle version du projet. Par ailleurs, l'API et le web sont lancés dans deux instances séparées (par exemple avec Tmux). Ces deux instances pourraient facilement être mises sur des conteneurs Docker pour permettre une multiplication plus aisée des services, notamment avec Docker Swarm/Kubernetes, en cas d'expansion de l'entreprise. Nous pourrions également envisager l'utilisation d'un CDN si l'entreprise s'internationalise avec le temps.
 
-## 3. Automatisation (CI/CD)
-
-Nous avons tenter de commencer cela, mais sans succès malheureusement pour le moment.
-
+Concernant la base de données, elle tourne sur un conteneur Docker.
