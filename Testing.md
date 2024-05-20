@@ -21,51 +21,41 @@ INDIVIDUEL
 
 # 1. Présentation globale des tests
 
-Pour les test, nous avons utiliser jest qui est un outils très rapide à implémenter et à prendre en main. c'est Alex et Gaetan qui se sont concentrer sur leur créations. tandis que Yassa continuait à développer le site web.
+Dans notre projet, nous avons tenu à effectuer au minimum trois types de tests : des tests unitaires, des tests end-to-end et des tests API. Ces trois types de tests nous permettront de développer de nouvelles compétences et de nous familiariser avec des outils utilisés en entreprise, ce qui est essentiel à notre formation.
 
 # 2. Tests effectués
 
 ## 2.1 Tests unitaires : Outils et Bilan
 
-[A indiquer : 
-- l'outil de test
-- le nombre de test, 
-- le code coverage
-- la méthodologie pour le choix des valeurs d'input, 
-- les tableaux input/output utilisés pour construire les tests 
-- si possible la couverture des tests concernés.  
-- Le lien vers le code des tests en question
-- si cela est relevant, l'étudiant qui a mis en place le système permettant d'effectuer les tests.
-]
 
-Actuellement, nous nous concentrons sur la compréhension de Jest pour l'utiliser avec React, et nous avons déjà commencé à implémenter quelques tests unitaires. Nous en sommes pour le moment au début de leur mise en place, avec environ une quinzaine de tests développés, mais nous cherchons encore à rendre les tests dynamiques en lien avec la page que nous développons
+Pour nous permettre d'effectuer des tests unitaires, nous avons utilisé Jest. Ces tests unitaires seront implémentés sur les fonctions utilisées par la page du panier du site, qui font appel à de nombreuses fonctions et qui sont les plus adaptées à être testées. Nous avons déjà commencé à implémenter quelques tests unitaires. Nous en sommes pour le moment au début de leur mise en place, avec environ une quinzaine de tests développés, mais nous cherchons encore à rendre les tests dynamiques en lien avec la page que nous développons. Nous avons pu développer une vingtaine de tests unitaires.
 
 ## 2.2 Tests d'intégration et Tests d'API : Outils et Bilan 
 
+Pour effectuer des tests API, nous avons décidé d'utiliser Postman, un outil performant et très connu pour son efficacité en matière d'automatisation et d'utilisation. Les premiers tests effectués visaient à vérifier la connectivité entre le site web et l'API, avant de tester si l'API répondait correctement avec les bonnes valeurs. Par exemple, nous vérifions qu'aucune valeur nulle n'a été ajoutée parmi les données utilisateur, ce qui pourrait signaler un problème dans le code. Malheureusement, environ 6 à 7 tests de différentes routes étaient périmés en raison de changements dans l'API et de la sécurisation (token) de celle-ci. Nous avons dû les simplifier pour qu'ils restent valides (mais le code des tests original est toujours en commentaire).
 Test API : [ici](https://app.getpostman.com/join-team?invite_code=a45363ad5c95534e175b3ff224c85228&target_code=a68773d9cbebfa7dfe0892bc9e1f89f7)
 
 
 ## 2.3 Tests end-to-end : Bilan 
 
-L'objectif est de tester le fonctionnement du changement de page sur la bannière.
+Pour les tests end-to-end, nous avons utilisé Cypress, un framework JavaScript qui permet de tester un site en simulant le comportement humain. Ces tests sont très longs à développer, mais ils ont l'avantage de simuler le comportement humain. C'est pourquoi nous n'en avons développé que trois : un pour vérifier si notre barre de navigation du site menait bien au bon endroit, un second pour tester que le panier du client était bien sauvegardé dans la base de données lorsque la quantité d'un produit était modifiée, et enfin un dernier pour vérifier que le visuel de la page /product n'avait pas de problèmes avec l'activation du hover lorsque la souris était sur un produit.
 
-# 3. Rapport de test et interprétation
+Malheureusement, à la fin de ce projet, tous ces tests ne sont plus à jour en raison de la sécurisation du site (avec un token nécessaire pour visualiser le panier d'un client), des nombreux changements effectués, etc. Cependant, les concepts ont été acquis.
 
 
+# 3. Tests individuels (a priori pour US personnelles)
 
-# 4. Tests individuels (a priori pour US personnelles)
+## 3.1 Etudiant gaêtan
 
-## 4.1 Etudiant gaêtan
+J'ai commencé par développer quelques tests unitaires avant de laisser Alex les terminer, afin de me concentrer davantage sur les tests API avec Postman. Postman s'est avéré assez simple à prendre en main et très pratique à automatiser. Ensuite, je me suis attardé sur les tests end-to-end, qui comme nous l'entendons souvent, prennent du temps à être mis en place. Pour cela, j'ai utilisé Cypress et ai écrit trois tests pour tester trois logiques différentes : la barre de navigation, le panier et l'affichage des produits sur la page /products.
 
-J'ai commencer par développer quelques testes pour ensuite tenter de rendre l'affichage de la page de test dynamique en fonction du code qui m'a pris du temps et sans réussite.
+## 3.2 Etudiant 2 alex
 
-## 4.2 Etudiant 2 alex
+Après le développement de la page panier, j'ai pu implémenter mes tests unitaires pour vérifier si mes fonctions de calcul du panier étaient correctes. Mes tests fonctionnent sans soucis. D'ailleurs, ces tests m'ont permis de trouver une faille dans mon code que j'ai donc pu corriger.
 
-Mes test fonctionne sans soucis, ces test m'ont permis de trouver une faille dans mon code que j'ai donc pu régler
+## 3.3 Etudiant Yassa
 
-## 4.3 Etudiant Yassa
+Après m'être plutôt consacré au développement du site, j'ai finalement implémenté quelques petits tests API avec Gaetan pour comprendre comment fonctionnait Postman et son environnement.
 
-Je me suis actuellement concentrer sur le reste du code de l'application et je ferais mes test plus tard
 
-## 4.4 Etudiant 4
 
