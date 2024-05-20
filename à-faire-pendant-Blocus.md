@@ -25,11 +25,15 @@ Apres vacances
 * Un peu d'optimisation (images) **(gaetan) ✓**
 * mettre à jours le wiki github **(gaetan 4✓/5✓/6/7/8/9 & yassa 1/2/3 & alex BILAN)**
 * remettre les tests à jours **(alex & gaetan ✓)**
-* faire un power point pour présenter le tout
-* faire une vidéo du projet
 * rendre tout le code plus propre(ajouter des try/ réponse avec  des code erreurs logique lors des requtes vers la DB dans tout API) si pas (linter) **(alex) ✓**
 * régler les quelques petit soucis + code clair **(alex) ✓**
 * un bon tri/filtres/pagination **(yassa)**
 * super admin **(alex) ✓**
 * envoyer mail **(gaetan) ✓**
+
+
+A finir avant 29 avril :
+* faire un power point pour présenter le tout
+* faire une vidéo du projet
 * check commentaire tous correct
+* ne plus avoir les mots de clefs de cryptage en clair...
