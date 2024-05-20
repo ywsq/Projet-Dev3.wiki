@@ -13,4 +13,6 @@ Avec l'objectif d'avoir tout de même une belle photo en page de garde, nous n'a
 Une chose à ne pas oublier de faire est aussi de mettre les image au dimension utilisé sur le site (dans notre càs nous utilisions toute l'image)
 
 
+# utilisation de 2 tokens
+
 # Test du site par un inconnu
