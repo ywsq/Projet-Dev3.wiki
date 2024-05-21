@@ -22,6 +22,7 @@ Dans notre site, pour gérer la connexion des utilisateurs, nous allons utiliser
 
 Lors des tests de charge réalisés avec un nombre croissant d'utilisateurs, de 0 à 100, les résultats révèlent une augmentation progressive du nombre de requêtes par seconde (RPS), atteignant 9,4 pour 100 utilisateurs, sans qu'aucun échec de requête notable ne soit observé. Le temps de réponse diminue initialement de manière significative, passant de 120 ms à 37 ms lorsque 100 utilisateurs sont simultanément en ligne, en raison probablement du remplissage du cache, ce qui permet une réponse plus rapide. Cependant, ces résultats indiquent une bonne gestion de la charge jusqu'à 100 utilisateurs, avec environ une dizaine de requêtes par seconde.
 
+Voila le liens du fichier pour lancer lucost (ce petit code python va lancer un serveur web en local ou l'on peut lancer les tests) : [ici](https://github.com/ywsq/Projet-Dev3/blob/main/web/locust%20test/locustfile.py)
 
 ![image](https://github.com/ywsq/Projet-Dev3/assets/104975033/22379a0f-7aa7-43d4-b29f-875a060dba8b)
 
