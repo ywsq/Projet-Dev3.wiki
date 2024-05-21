@@ -43,5 +43,5 @@ A finir avant 29 avril :
 * site avec style API **(gaetan) ✓**
 * parler futur **(gaetan) ✓**
 * responsive écrire wiki autre **(yassa)**
-* lien vers code de tests **(gaetan)**
+* lien vers code de tests **(gaetan) ✓**
 * fonction pour traiter le texte de l'adresse mail et éviter les injection sql **(gaetan)**
