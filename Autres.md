@@ -44,4 +44,5 @@ Cependant, comme mentionné précédemment, nous avons également fait tester le
 # Sauvegarde de la DB
 
 Comme déjà dit précédemment dans ce wiki, sauvegarder notre base de données à un seul endroit est très risqué (surtout si ce n'est pas notre matériel, par exemple un VPS). C'est pourquoi nous avons mis en place des sauvegardes automatiques tous les jours avec le site SimpleBackup. Ce service va se connecter au VPS, puis à la base de données (car celle-ci n'est pas directement accessible depuis l'extérieur pour des raisons de sécurité), pour faire une copie de la base de données et la transformer en un fichier compressé qu'il va sauvegarder dans le Google Drive de Gaetan (et plus tard dans celui de l'entreprise). Ainsi, en cas de problème, SimpleBackup pourra décompresser ce fichier et nous restituer la dernière sauvegarde de la base de données (avec un maximum d'un jour de retard).
+
 ![image](https://github.com/ywsq/Projet-Dev3/assets/104975033/0002eb36-23d9-4ea2-9c90-17fefb61e0f6)
