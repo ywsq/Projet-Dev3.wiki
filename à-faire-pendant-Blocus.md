@@ -35,6 +35,8 @@ Apres vacances
 A finir avant 29 avril :
 * faire un power point pour présenter le tout **(alex)**
 * faire une vidéo du projet **(yassa)**
+* faire wiki 1,2,3 **(yassa)**
+
 * check commentaire tous correct **(gaetan)**
 * ne plus avoir les mots de clefs de cryptage plus en clair... **(gaetan)**
 
