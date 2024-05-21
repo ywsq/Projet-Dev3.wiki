@@ -43,3 +43,5 @@ A finir avant 29 avril :
 * Finir BILAN **(Tous)**
 * finir doc **(gaetan)**
 * site avec style API **(gaetan)**
+* parler futur **(gaetan)**
+* responsive écrire wiki autre **(yassa)**
