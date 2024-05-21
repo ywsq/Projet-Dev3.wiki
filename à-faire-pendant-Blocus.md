@@ -35,7 +35,6 @@ Apres vacances
 A finir avant 29 avril :
 * faire un power point pour présenter le tout **(alex)**
 * faire une vidéo du projet **(yassa)**
-* faire un test postman **(yassa)**
 * faire wiki 1,2,3 **(yassa)**
 * ajuster le style des fenetres qui pop-up lorsque l'on clique sur edit ou view (rendre plus petit) **(yassa)**
 * check commentaire tous correct **(gaetan)**
@@ -45,3 +44,5 @@ A finir avant 29 avril :
 * site avec style API **(gaetan)**
 * parler futur **(gaetan)**
 * responsive écrire wiki autre **(yassa)**
+* lien vers code de test **(gaetan)**
+* fonction pour traiter le trexte de l'adresse mail **(gaetan)**
