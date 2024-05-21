@@ -12,7 +12,7 @@
 
 Pour héberger notre serveur, nous avons utilisé le VPS OVH mis à notre disposition par l'EPHEC. Cette solution est fonctionnelle et serait identique à celle que le client utiliserait plus tard, grâce à son faible coût mensuel, qui s'élève à environ 15 euros. C'est un coût très raisonnable. Actuellement la sécurisation de celui ci (fire-wall/non-super-user) est déjà mise en place et devra être installer sur le futur serveur du client.
 
-Le fait d'avoir notre serveur dans un data center certifie sa connectivité avec une infrastructure en cas de problème.
+Le fait d'avoir notre serveur dans un data center certifie sa connectivité avec une infrastructure en cas soucis internet et d'électricité, mais il faut toujours faire gaffe au données qui pourrait être perdu en càs d'incendie,....
 
 Cependant, nous devons tout de même prendre des précautions et garder une copie de ce qui se trouve sur notre VPS en cas de dysfonctionnement de celui-ci. C'est pourquoi nous utiliserons un service cloud chez un autre hébergeur pour sauvegarder une copie de la base de données en cas de problème
 
