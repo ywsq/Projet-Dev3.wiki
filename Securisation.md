@@ -45,6 +45,10 @@ Comme contre-mesure pour mieux gérer l'accessibilité à la base de données, n
 
 En termes de sécurisation du site, nous avons également utilisé HTTPS pour chiffrer nos mots de passe de bout en bout. Nous avons crypté les mots de passe dans la base de données afin de prévenir leur fuite en cas de violation de la base de données. De plus, nous avons configuré l'API pour n'accepter que les requêtes provenant du domaine du site web, afin d'éviter que des requêtes puissent être lancées directement vers l'API.
 
+# 2.1 injection SQL page /login
+
+Nous avons également voulu nous protéger contre les injections SQL sur notre page /login. Pour cela, nous avons d'abord remarqué que le mot de passe complété par l'utilisateur n'était pas directement envoyé à la base de données, mais plutôt comparé avec bcrypt.compare() au mot de passe récupéré de la base de données, ce qui empêche les injections SQL de ce côté-là. Cependant, pour récupérer le mot de passe crypté de l'utilisateur, nous le cherchions dans la base de données par rapport à l'email fourni. Dans ce cas, nous devions donc vérifier que l'email fourni par l'utilisateur n'était pas une injection SQL et que c'était bien un email valide. Pour ce faire, nous avons utilisé une expression régulière (regex) qui vérifie la validité de la forme de l'email donné.
+
 # 3. Validation de la sécurité
 
 Avez-vous demandé ou effectué un "pentest" de votre application, par ex. avec un autre groupe?
@@ -72,8 +76,7 @@ En bilan de la sécurisation de notre site, nous dirions qu'actuellement, nous s
 * Utilisation token pour se connecter sur certaines pages
 * Cryptage des password dans la DB
 * L'origine des requetés ne peuvent qu'être de la page web elle même ce qui évité des requetés vers API directe.
-* injection SQL dans la page login impossible
-
+* injection SQL dans la page /login à été sécurisé
 
 
 
