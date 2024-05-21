@@ -20,7 +20,7 @@ Pour après les vacances
 
 
 Apres vacances
-* Tester site avec outils extérieurs (sécu) **(gaetan)**
+* Tester site avec outils extérieurs (sécu) **(gaetan) ✓**
 * requete vers API sont que accepter depuis le site (sécu) **(gaetan) ✓**
 * Un peu d'optimisation (images) **(gaetan) ✓**
 * mettre à jours le wiki github **(gaetan 4✓/5✓/6✓/7✓/8✓/9✓ & yassa 1/2/3 & alex BILAN)**
