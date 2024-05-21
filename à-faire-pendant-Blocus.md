@@ -36,4 +36,5 @@ A finir avant 29 avril :
 * faire un power point pour présenter le tout
 * faire une vidéo du projet
 * check commentaire tous correct
-* ne plus avoir les mots de clefs de cryptage en clair...
+* ne plus avoir les mots de clefs de cryptage plus en clair...
+
