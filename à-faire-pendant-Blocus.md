@@ -41,7 +41,7 @@ A finir avant 29 avril :
 * Finir BILAN **(Tous)**
 * finir doc **(gaetan) ✓**
 * site avec style API **(gaetan) ✓**
-* parler futur **(gaetan)**
+* parler futur **(gaetan) ✓**
 * responsive écrire wiki autre **(yassa)**
 * lien vers code de tests **(gaetan)**
 * fonction pour traiter le texte de l'adresse mail et éviter les injection sql **(gaetan)**
