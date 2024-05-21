@@ -23,6 +23,8 @@ Concernant la conception de l'API, nous aurons une route de base `/api/..`. Ensu
 
 "Pour documenter notre API, nous utiliserons Swagger, qui permet de créer automatiquement une page regroupant toutes les routes disponibles dans l'API et d'y inscrire leur documentation.
 
+Voici le lien pour s'y connecter : [ici](http://dev3.l2-2.ephec-ti.be:8080/api-docs/)
+
 
 ## 3. Outils utilisés pour développer et tester l'API 
 Pour tester notre API, nous utiliserons Postman pour automatiser les tests, ce qui nous permettra d'effectuer des tests API de manière rapide et efficace. Nous en parlerons également plus en détail dans la section sur les tests.
