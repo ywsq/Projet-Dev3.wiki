@@ -14,7 +14,7 @@ Pour héberger notre serveur, nous avons utilisé le VPS OVH mis à notre dispos
 
 Le fait d'avoir notre serveur dans un data center certifie sa connectivité avec une infrastructure en cas soucis internet et d'électricité, mais il faut toujours faire gaffe au données qui pourrait être perdu en càs d'incendie,....
 
-Cependant, nous devons tout de même prendre des précautions et garder une copie de ce qui se trouve sur notre VPS en cas de dysfonctionnement de celui-ci. C'est pourquoi nous utiliserons un service cloud chez un autre hébergeur pour sauvegarder une copie de la base de données en cas de problème
+Cependant, nous devons tout de même prendre des précautions et garder une copie de ce qui se trouve sur notre VPS en cas de dysfonctionnement de celui-ci. C'est pourquoi pour notre code, GitHub nous permet de garder sauver la version et pour la base de données, nous la sauvons toutes les jours automatiquement grace à simpleBacku^p qui va se connecter à celle ci et la sauver dans un fichier compresser dans le google drive de l'entreprise (actuellement dans le google drive de gaetan)
 
 ## 2. Technique de déploiement
 
