@@ -33,8 +33,8 @@ Apres vacances
 
 
 A finir avant 29 avril :
-* faire un power point pour présenter le tout
-* faire une vidéo du projet
-* check commentaire tous correct
-* ne plus avoir les mots de clefs de cryptage plus en clair...
+* faire un power point pour présenter le tout **(alex)**
+* faire une vidéo du projet **(yassa)**
+* check commentaire tous correct **(gaetan)**
+* ne plus avoir les mots de clefs de cryptage plus en clair... **(gaetan)**
 
