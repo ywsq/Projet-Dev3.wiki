@@ -72,7 +72,7 @@ En bilan de la sécurisation de notre site, nous dirions qu'actuellement, nous s
 * Utilisation token pour se connecter sur certaines pages
 * Cryptage des password dans la DB
 * L'origine des requetés ne peuvent qu'être de la page web elle même ce qui évité des requetés vers API directe.
-
+* injection SQL dans la page login impossible
 
 
 
