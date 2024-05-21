@@ -37,12 +37,11 @@ A finir avant 29 avril :
 * faire une vidéo du projet **(yassa)**
 * faire wiki 1,2,3 **(yassa)**
 * ajuster le style des fenetres qui pop-up lorsque l'on clique sur edit ou view (rendre plus petit) **(yassa)**
-* check commentaire tous correct **(gaetan)**
 * ne plus avoir les mots de clefs de cryptage plus en clair... **(gaetan)**
 * Finir BILAN **(Tous)**
-* finir doc **(gaetan)**
-* site avec style API **(gaetan)**
+* finir doc **(gaetan) ✓**
+* site avec style API **(gaetan) ✓**
 * parler futur **(gaetan)**
 * responsive écrire wiki autre **(yassa)**
-* lien vers code de test **(gaetan)**
-* fonction pour traiter le trexte de l'adresse mail **(gaetan)**
+* lien vers code de tests **(gaetan)**
+* fonction pour traiter le texte de l'adresse mail et éviter les injection sql **(gaetan)**
