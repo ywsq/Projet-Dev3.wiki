@@ -41,5 +41,5 @@ A finir avant 29 avril :
 * check commentaire tous correct **(gaetan)**
 * ne plus avoir les mots de clefs de cryptage plus en clair... **(gaetan)**
 * Finir BILAN **(Tous)**
-* finir doc
-* site avec style API
+* finir doc **(gaetan)**
+* site avec style API **(gaetan)**
