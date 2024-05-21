@@ -35,6 +35,7 @@ Voila le fichier de test ici : [ici](https://github.com/ywsq/Projet-Dev3/blob/ma
 ## 2.2 Tests d'intégration et Tests d'API : Outils et Bilan 
 
 Pour effectuer des tests API, nous avons décidé d'utiliser Postman, un outil performant et très connu pour son efficacité en matière d'automatisation et d'utilisation. Les premiers tests effectués visaient à vérifier la connectivité entre le site web et l'API, avant de tester si l'API répondait correctement avec les bonnes valeurs. Par exemple, nous vérifions qu'aucune valeur nulle n'a été ajoutée parmi les données utilisateur, ce qui pourrait signaler un problème dans le code. Malheureusement, environ 6 à 7 tests de différentes routes étaient périmés en raison de changements dans l'API et de la sécurisation (token) de celle-ci. Nous avons dû les simplifier pour qu'ils restent valides (mais le code des tests original est toujours en commentaire).
+
 Invitation au groupe Postman pour voir nos test API : [ici](https://app.getpostman.com/join-team?invite_code=1d1f5eea1b38707996843fea929d27e6&target_code=e9f0db88c7a920bc0e99146805559b7c)
 
 
