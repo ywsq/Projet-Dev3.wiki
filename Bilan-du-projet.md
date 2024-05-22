@@ -21,11 +21,15 @@ _[Eléments que vous souhaitez mettre en avant pour l'évaluation : réalisation
 
 Je me suis occupé du panier et des commandes. Malgré le fait que j'ai eu du mal à faire certains points, j'ai pu réaliser ce que je voulait afin d'avoir un résultat satisfaisant et fonctionnel dans l'ensemble.
 
-## Etudiant 2
+## Gaetan
 
-## Etudiant 3
+Personnellement, dans ce projet, je me suis principalement occupé de mettre en place le backend (API, JWT, DB), de la mise en ligne du site sur nos VPS, et de la sécurité du site. J'ai également fait du frontend, mais beaucoup moins que les autres membres de mon groupe qui préféraient travailler sur ces parties-là. À la fin de ce projet, je pense avoir vraiment réussi à apprendre et comprendre comment mettre un site en ligne avec une base de données, un frontend et un backend.
 
-## Etudiant 4
+Parmi les ajouts originaux que j'ai pu implémenter, par rapport aux autres groupes, on peut citer l'utilisation de deux tokens pour la connexion d'un utilisateur (un token de connexion et un token de rafraîchissement). Nous avons aussi tenté d'optimiser le site, notamment en travaillant sur l'optimisation d'une image et en cherchant des ressources pour savoir quoi améliorer à l'avenir. J'ai également pu faire des tests de fréquentation du site avec Locust. Et dernièrement un dernier points original qui me viennent à l'esprit, est la sauvegarde automatique de la base de données dans le cloud (mon Google Drive) que j'ai implémentée.
+
+## Yassa
+
+
 
 # 3. Bilan de la Collaboration
 
@@ -47,28 +51,21 @@ Le gestionnaire de tâches a permis un avancement plus fluide dans notre travail
 
 Nous avons consacré beaucoup de temps et d'énergie à ce projet afin de le faire le plus complet possible et pour que chaque membre du groupe soit satisfait du résultat.
 
-[Tableau à adapter à votre projet sur base de vos timesheets]
-
-| Type de tâche | Etudiant 1 | Etudiant 2 | Etudiant 3 |  Etudiant 4 |
-|---------------|------------|------------|------------|------------|
-| Formation     |      xxh   |            |            |            |
-| Analyse US    |      xxh   |            |            |            |
-| Réunion       |      xxh   |            |            |            |
-| Backend       |      xxh   |            |            |            |
-| Backend DB    |      xxh   |            |            |            |
-| Backend API   |      ...   | ...        |            |            |
-| Frontend      |            |            |            |            |
-| Rédaction wiki|            |            |            |            |
-| ...           |            |            |            |            |
-| **Total**     |   **xxxh** |**xxxh**    |            |            |
+[Tableau à adapter à votre projet sur base de vos timesheets] => voir Excel dans le teams
 
 _[+ analyse réflexive : Qu'avez-vous pensé de l'investissement en temps ? Comment les efforts ont-ils été réparti dans le projet ? Le travail a-t-il été équilibré entre vous?  ]_
-
-
-# Bilans individuels
+cccBilans individuels
 
 _[Ne pas oublier de remettre le formulaire individuel qui fera office de rapport individuel.]_
 
 **Alex**
 
 J'ai apprécié travailler sur ce projet. En effet, il m'a permis d'apprendre beaucoup de matière et de comprendre mieux les points de matière vus en cours théorique. De plus, ça m'a permis d'améliorer mes compétence en gestion de temps et travail de groupe pour que je puisse travailler avec plus d'efficacité sur mes futur projets. Ce projet sera donc une étape importante de mon parcours scolaire.
+
+**Gaetan** 
+
+À la fin de ce projet, je suis très content du résultat final que nous avons obtenu. Avec ce projet terminé, j'estime avoir appris énormément de choses sur le fonctionnement d'un site en ligne avec une base de données, un frontend et un backend. Je serais désormais capable d'en recréer un de mon côté, par exemple pour un projet personnel, de A à Z.
+
+La chose la plus importante dans ce type de projet je trouve, n'est pas nécessairement de tout faire parfaitement à 100% (comme une couverture de tests à 100% ou l'absence totale de failles (ce qui demande un temps de travail trop conséquent et est complique du à notre apprentissage de nouvelles choses chaque semaine). Mais je trouve que l'objectif de ce type de projet est plutôt de toucher à tout et d'avoir une idée de toutes les choses que l'on devrait mettre en place lors de vrais projets concrets et de savoir à quoi l'on devrait faire attention.
+
+Enfin, ce projet nous a souvent permis de prendre du recul sur ce que nous faisions grâce aux réunions que nous avons eues avec notre tuteur. Ces réunions nous ont donné une vision plus large et critique du projet, que nous tentons d'adopter de plus en plus pour les futur projets.
