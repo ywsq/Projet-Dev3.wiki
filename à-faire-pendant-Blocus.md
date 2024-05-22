@@ -38,7 +38,7 @@ A finir avant 29 avril :
 * faire wiki 1,2,3 **(yassa)**
 * ajuster le style des fenetres qui pop-up lorsque l'on clique sur edit ou view (rendre plus petit) **(yassa)**
 * ne plus avoir les mots de clefs de cryptage plus en clair... **(gaetan) ✓**
-* Finir BILAN **(Tous)**
+* Finir BILAN **(gaetan ✓/ yassa /alex )**
 * finir doc **(gaetan) ✓**
 * site avec style API **(gaetan) ✓**
 * parler futur **(gaetan) ✓**
