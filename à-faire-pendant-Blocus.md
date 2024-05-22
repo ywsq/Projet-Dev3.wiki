@@ -43,7 +43,7 @@ A finir avant 29 avril :
 * finir doc **(gaetan) ✓**
 * site avec style API **(gaetan) ✓**
 * parler futur **(gaetan) ✓**
-* responsive écrire wiki autre **(yassa)**
+* responsive écrire wiki autre **(yassa) ✓**
 * lien vers code de tests **(gaetan) ✓**
 * fonction pour traiter le texte de l'adresse mail et éviter les injection sql **(gaetan) ✓**
 * faire en sorte que nom dans /profile ne bug pas quand trop long **(yassa)**
