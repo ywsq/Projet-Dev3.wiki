@@ -65,17 +65,21 @@ A partir de l'interface admin, les articles peuvent être créé, modifié et é
 Nous avons tous pu nous organiser et passer à peu près le même temps sur le projet afin que tous le monde puisse contribuer de manière équitable. Nous travaillions le weekend surtout et mettions à jour nos avancées chaque mardi, lors de la réunions de groupe.
 
 - Planification et Conception :
+
 Analyse des besoins : Nous avons commencé par une analyse des besoins pour déterminer les fonctionnalités essentielles du site. Chacun a apporté des idées sur les caractéristiques indispensables, comme la gestion des produits, le panier d'achat, et le système de paiement.
 Maquettes : Une fois les besoins identifiés, nous avons créé une maquettes. Un membre du groupe s'est concentré sur cette tâche, en utilisant des outils comme Figma, afin de visualiser l'interface utilisateur.
 
 - Développement Front-End :
+
 REACT/CSS : Un membre s'est spécialisé dans la structure REACT et un autre sur la mise en forme CSS du site, garantissant une interface utilisateur attrayante et intuitive.
 
 - Développement Back-End :
+
 Base de données : Tous les membres ont travaillé sur la conception et la gestion de la base de données, en utilisant MySQL. Ils ont mis en place les tables nécessaires pour gérer les utilisateurs, les produits, les commandes, etc.
 Serveur et API : Un autre membre a développé l'API et les services back-end, en utilisant Node.js et Express. Cela incluait la gestion des sessions utilisateur, l'authentification, et l'intégration des systèmes de paiement.
 
 - Tests et Qualité :
+
 Tests unitaires et intégration : Nous avons tous participé à l'écriture et à l'exécution des tests unitaires et d'intégration pour s'assurer que chaque composant du site fonctionne correctement et que l'ensemble est bien intégré.
 Test utilisateur : Nous avons aussi effectué des tests utilisateurs en invitant des amis et des collègues à naviguer sur le site et à nous fournir des retours, que nous avons utilisés pour effectuer des ajustements et des améliorations.
 
