@@ -4,7 +4,7 @@
 
 Nom | Pseudo Github | US personnelle décrite | US personelle implémentée 
 --- | ------------- | ---------- | -------------- 
-[gaetan carbonnelle] | [gaggaetan] | [Lien US] | [Lien US] 
+[gaetan carbonnelle] | [gaggaetan](https://github.com/gaggaetan) | [Lien US](https://github.com/users/ywsq/projects/1/views/1?pane=issue&itemId=56179319) | [Lien US](https://ephec.sharepoint.com/sites/enregistrement796/_layouts/15/stream.aspx?id=%2Fsites%2Fenregistrement796%2FDocuments%20partages%2FGeneral%2FRecordings%2FR%C3%A9union%20dans%20%C2%AB%C2%A0General%C2%A0%C2%BB%2D20240402%5F121623%2DEnregistrement%20de%20la%20r%C3%A9union%2Emp4&nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJTdHJlYW1XZWJBcHAiLCJyZWZlcnJhbFZpZXciOiJTaGFyZURpYWxvZy1MaW5rIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXcifX0&ga=1&referrer=StreamWebApp%2EWeb&referrerScenario=AddressBarCopied%2Eview%2Ef978158c%2Dcb9e%2D47c8%2D994e%2D74b00ea7df86) 
 [Alex Laroy] | [4lex42](https://github.com/4lex42) | [Lien US](https://github.com/users/ywsq/projects/1/views/1?pane=issue&itemId=54268431) | [Lien US](https://ephec.sharepoint.com/sites/DEV3246/_layouts/15/stream.aspx?id=%2Fsites%2FDEV3246%2FDocuments%20partages%2FGeneral%2FRecordings%2FNouvelle%20r%C3%A9union%20de%20canal%2D20240402%5F133345%2DEnregistrement%20de%20la%20r%C3%A9union%2Emp4&referrer=StreamWebApp%2EWeb&referrerScenario=AddressBarCopiedShareExpTreatment%2Eview) 
 [Yassa Wasiq] | [ywsq] | [Lien US] | [Lien US] 
 
