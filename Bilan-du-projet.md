@@ -7,7 +7,27 @@ _[Êtes-vous arrivés à un objectif satisfaisant dans le cadre de ce projet ? C
 
 _[Y a-t-il des bugs résiduelles ou une dette technique ? Description des éventuels "éléments défecteux" identifiés, à corriger dans des versions ultérieures. Pointez éventuellement vers les "issues" de votre repo si ces dernières sont claires et bien organisées. A refaire, comment améliorer l'application ?]_
 
-Nous sommes arrivé à un résultat satisfaisant en nous basant sur ce qui a été vu en cours théorique car nous avons explorés tous les points de matières abordés dans ce cours. Nous avons essayé un maximum de réalisé chaque partie du projet parfaitement pour qu'il ne subsiste aucun bug majeur. Malheureusement, nous n'avons pas eu le temps nécessaire pour complètement finir ce projet mais nous avons mis tous nos efforts dans les points les plus importants qui en font une application fonctionnelle. De plus, le client est satisfait de ce que nous avons fait lors de ce projet même s'il savait que ce ne serait pas fini, il a pu avoir un exemple de ce qu'il souhaitait et pourra s'inspirer de notre web app pour créer la sienne.
+Bilan de la web app réalisée
+
+Nous sommes arrivés à un résultat satisfaisant en nous basant sur ce qui a été vu en cours théorique car nous avons exploré tous les points de matière abordés dans ce cours. Nous avons essayé de réaliser chaque partie du projet parfaitement pour qu'il ne subsiste aucun bug majeur. Malheureusement, nous n'avons pas eu le temps nécessaire pour complètement finir ce projet, mais nous avons mis tous nos efforts dans les points les plus importants qui en font une application fonctionnelle.
+
+- Objectifs et Phases du Projet :
+
+Objectifs Atteints : Nous avons atteint un niveau de satisfaction élevé en intégrant les fonctionnalités clés telles que la gestion des produits, le panier d'achat, la gestion des clients et le système d'administrateurs. Ces fonctionnalités ont été testées et validées, montrant un bon fonctionnement global.
+Phases Réalisées : Toutes les phases majeures, de la conception à la mise en œuvre, ont été menées à bien. La planification, le développement front-end et back-end ont été réalisés avec rigueur et attention aux détails.
+
+- Satisfaction du Client et de l'Équipe :
+
+Client Satisfait : Le client est satisfait de ce que nous avons accompli. Même s'il savait que le projet ne serait pas entièrement terminé, il a pu obtenir un prototype fonctionnel qui répond à ses attentes et sur lequel il peut se baser pour de futures améliorations.
+Satisfaction de l'Équipe : Nous sommes également satisfaits de notre travail, car nous avons pu mettre en pratique les concepts théoriques appris en cours. Toutefois, nous sommes conscients qu'il reste des aspects à améliorer et des fonctionnalités à compléter.
+
+- Améliorations Futures :
+
+Fonctionnalités à Ajouter : Pour atteindre la version finale idéale, il faudrait ajouter des fonctionnalités comme des recommandations de produits, une gestion plus avancée des utilisateurs et un moyen de payement.
+
+- Éléments Défectueux :
+
+Plan pour les Futures Versions : Pour les versions ultérieures, il serait judicieux d'intégrer des tests automatisés plus exhaustifs et de renforcer la sécurité, notamment en matière de protection des données personnelles et de prévention des attaques courantes (XSS, CSRF).
 
 _[Y a-t-il eu des changements d'architecture durant le projet, pour quelles raisons ?]_
 
