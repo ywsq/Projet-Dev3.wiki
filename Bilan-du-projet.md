@@ -65,9 +65,12 @@ _[Ne pas oublier de remettre le formulaire individuel qui fera office de rapport
 
 **Alex**
 
+Je suis très satisfait du travail accomplis lors de ce projet, non seulement par rapport au travail fourni mais aussi pour notre travaille d'équipe qui  nous a permis d'apprendre à développer en équipe et avec des outils comme github. Je serait désormais capable de recréer un projet comme celui-ci seul, même si ça prendrait plus de temps, grâce à toute la matière assimilée au long de la création de notre Web app.
+
 J'ai apprécié travailler sur ce projet. En effet, il m'a permis d'apprendre beaucoup de matière et de comprendre mieux les points de matière vus en cours théorique. De plus, ça m'a permis d'améliorer mes compétence en gestion de temps et travail de groupe pour que je puisse travailler avec plus d'efficacité sur mes futur projets. Ce projet sera donc une étape importante de mon parcours scolaire.
 
 **Yassa**
+
 Je suis satisfait du travail accompli pas seulement pour l'aspect final de la Web app et son fonctionnement mais également pour le travail en équipe effectué. Le travail en équipe s'est deroule de manière fluide de manière générale. Malgré que l'on soit un groupe de 3, on a su repartir les charges entre nous et avancer chacun de manière cohérente et en gardant contact des avancées.
 J'ai pu mettre en pratique des notions que j'ai vu au cours et cela m'a permis de découvrir le react. Au debut, il a fallu s'adapter très vite au langage afin de commencer le plus tôt de travailler avec. Cela a été un défi mais m'a permis d'être familié avec un langage très populaire et de plus en plus répandu dans le monde professionnel. De plus les autres membres du groupe m'ont beaucoup apporte également par le partage de leur connaissances et compréhension de leur tâches. Régulièrement nous échangeons et expliquons ce que nous avions appris et implémenté pour que les autres membres puissent faire de même et participer aux différents aspects de la conception, que ce soit backend ou frontend.
 
