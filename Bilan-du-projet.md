@@ -44,17 +44,60 @@ A partir de l'interface admin, les articles peuvent être créé, modifié et é
 
 Nous avons tous pu nous organiser et passer à peu près le même temps sur le projet afin que tous le monde puisse contribuer de manière équitable. Nous travaillions le weekend surtout et mettions à jour nos avancées chaque mardi, lors de la réunions de groupe.
 
+- Planification et Conception :
+Analyse des besoins : Nous avons commencé par une analyse des besoins pour déterminer les fonctionnalités essentielles du site. Chacun a apporté des idées sur les caractéristiques indispensables, comme la gestion des produits, le panier d'achat, et le système de paiement.
+Maquettes : Une fois les besoins identifiés, nous avons créé une maquettes. Un membre du groupe s'est concentré sur cette tâche, en utilisant des outils comme Figma, afin de visualiser l'interface utilisateur.
+
+- Développement Front-End :
+REACT/CSS : Un membre s'est spécialisé dans la structure REACT et un autre sur la mise en forme CSS du site, garantissant une interface utilisateur attrayante et intuitive.
+
+- Développement Back-End :
+Base de données : Tous les membres ont travaillé sur la conception et la gestion de la base de données, en utilisant MySQL. Ils ont mis en place les tables nécessaires pour gérer les utilisateurs, les produits, les commandes, etc.
+Serveur et API : Un autre membre a développé l'API et les services back-end, en utilisant Node.js et Express. Cela incluait la gestion des sessions utilisateur, l'authentification, et l'intégration des systèmes de paiement.
+
+- Tests et Qualité :
+Tests unitaires et intégration : Nous avons tous participé à l'écriture et à l'exécution des tests unitaires et d'intégration pour s'assurer que chaque composant du site fonctionne correctement et que l'ensemble est bien intégré.
+Test utilisateur : Nous avons aussi effectué des tests utilisateurs en invitant des amis et des collègues à naviguer sur le site et à nous fournir des retours, que nous avons utilisés pour effectuer des ajustements et des améliorations.
+
 ## Bilan de l'utilisation de Git
 
 Les outils Git nous ont aidé à nous organiser et à avancer plus facilement dans le projet.
+
+- Gestion de version et collaboration :
+
+Branches et Fusion : Chaque membre du groupe a travaillé sur des branches individuelles pour développer des fonctionnalités spécifiques. Cela a permis de paralléliser le travail sans risquer de conflits majeurs dans le code. Les branches étaient fusionnées dans la branche principale après validation, ce qui garantissait une intégration continue et stable.
+Commits fréquents et significatifs : Nous avons pris l'habitude de faire des commits fréquents avec des messages clairs et descriptifs. Cela a facilité le suivi des modifications et la compréhension de l'évolution du projet par tous les membres.
+
+- Documentation et Communication :
+
+Wiki : Le wiki de notre dépôt GitHub a été utilisé pour documenter les décisions importantes, les conventions de codage, et les guides d'utilisation des outils et technologies. 
 
 ## Bilan de l'utilisation du gestionnaire de tâches
 
 Le gestionnaire de tâches a permis un avancement plus fluide dans notre travail parce que chacun savait ce qu'il avait à faire pour la semaine et pouvait avancer à son rythme.
 
+- Organisation et Planification :
+
+Définition des Tâches : Nous avons utilisé un gestionnaire de tâches, tel que Github Project, pour définir clairement chaque tâche à accomplir. Les tâches étaient décrites en détail, avec des objectifs spécifiques et des critères d'achèvement clairs, ce qui a permis de minimiser les ambiguïtés et d'assurer une compréhension commune.
+Priorisation : Les tâches étaient priorisées en fonction de leur importance et de leur urgence. Cela nous a aidés à nous concentrer sur les aspects critiques du projet et à respecter les délais. Chaque membre savait quelles tâches étaient les plus urgentes et pouvait ajuster son travail en conséquence.
+
+- Suivi de l'Avancement :
+
+Tableaux Kanban : Nous avons utilisé des tableaux Kanban pour visualiser l'état d'avancement des tâches. Les colonnes du backlog nous ont permis de suivre facilement le progrès de chaque tâche et de détecter rapidement les blocages.
+Mises à Jour Hebdomadaires : Lors de nos réunions de groupe chaque mardi, nous mettions à jour le gestionnaire de tâches pour refléter les progrès réalisés. Chacun expliquait l'avancement de ses tâches et signalait les éventuels problèmes rencontrés, ce qui facilitait la répartition des efforts et la résolution des difficultés.
+
+- Collaboration et Communication :
+
+Assignation des Tâches : Chaque tâche était assignée à un membre spécifique du groupe, ce qui clarifiait les responsabilités et évitait les chevauchements. Cela a également permis à chacun de se concentrer sur ses propres objectifs tout en contribuant à l'avancement global du projet.
+
+Adaptabilité et Flexibilité :
+
+Réévaluation Continue : Nous avons régulièrement réévalué les tâches en fonction des nouvelles informations et des défis imprévus. Cette flexibilité nous a permis d'adapter notre planification en temps réel et de répondre rapidement aux changements de priorités ou aux obstacles techniques.
+Suivi des Dépendances : Le gestionnaire de tâches nous a aidés à suivre les dépendances entre les tâches. Cela a assuré que les prérequis étaient complétés avant de commencer des tâches dépendantes, réduisant ainsi les risques de retard.
+
 ## Temps consacré au projet 
 
-Nous avons consacré beaucoup de temps et d'énergie à ce projet afin de le faire le plus complet possible et pour que chaque membre du groupe soit satisfait du résultat.
+Nous avons tous consacré beaucoup de temps et d'énergie à ce projet afin de le faire le plus complet possible et pour que chaque membre du groupe soit satisfait du résultat.
 
 [Tableau à adapter à votre projet sur base de vos timesheets] => voir Excel dans le teams
 
