@@ -11,16 +11,60 @@ Nom | Pseudo Github | US personnelle décrite | US personelle implémentée
 
 ## Description du projet
 
-Notre client est un CEO de trois magasin d’informatique, les services qu’ils propose sont des achats en gros pour des clients spécifique, des petites réparations et de petite achats d’électronique (coque, téléphone,..). Celui-ci nous a demandé de faire un site web vitrine sur lequel on tomberait en recherchant son magasin sur internet. Ce site web aurait comme fonctionnalité de base une vue d’ensemble sur la localisation de ses magasins, ses offres,.. Celui-ci permettrais aussi de se connecter en tant que client et commander en gros des produits. Il est important de savoir que pour être client, il faut que le CEO/administrateur l’autorise.
+Le projet a été développé pour répondre aux besoins de notre client, propriétaire de Star Mobile. Actuellement, il possède 3 magasins spécialisés dans la vente en gros d'accessoires pour téléphones. Ils proposent une large gamme de produits, chargeurs, coques, écrans de protection, haut-parleurs, matériels de réparation, etc.
+Ils sont fournisseur B2B et souhaitent s'ouvrir au digital en développant une interface web pour leur clients.
+Notre client nous a exprimé son besoin d'un site web professionnel qui permettrait aux visiteurs potentiels de découvrir ses magasins et ses services via une recherche internet.
+Le site web vise à offrir une vue d'ensemble claire et attrayante des services et des magasins en incluant:
+
+- Localisation des magasins: des cartes interactives permettent aux visiteurs de trouver facilement les magasins.
+
+- Catalogue produits: une section dédiée aux produits vendu par Star Mobile.
+
+- Services proposés: Des détails sur les services disponibles.
+
+En plus de servir d'une vitrine pour les visiteurs, le site inclus une fonctionnalité de connexion pour les clients autorisés. Après approbation par l'administrateur, les clients peuvent se connecter pour accéder à un portail d'achat.
+Sur ce portail ils pourront:
+
+- Parcourir le catalogue de produits: Voir le prix des produits disponibles à l'achat avec des descriptions détaillées.
+
+- Passer des commandes: Commander des produits directement via le site.
+
+Le but du projet est de créer une plateforme conviviale et efficace qui améliore la visibilité de Star Mobile et simplifie le processus d'achat pour ses clients professionels.
 
 ## Technologies choisies
 
-* Backend : node.js avec express
-* Frontend : React avec JSX
+### Backend
+Le backend a été développé avec Node.js et Express qui fournit une API RESTful pour la gestion des données.
+
+- Gestion des utilisateurs: CRUD (Create, Read, Update et Delete) pour les utilisateurs avec autorisés.
+
+- Gestion des produits: CRUD pour les produits.
+
+- Sécurité: Utilisation de JWT (JSON Web Token) pour sécuriser des endpoints de l'API.
+
+### Frontend
+Le frontend a été développé en React en utilisant JSX pour créer les composants et Tailwind CSS pour styliser les pages.
+
+- Composants réutilisables: Les composants React permettent de mieux gérer le code en réutilisant du code.
+
+- Routing: Mise en place de React Router pour la navigation entre les pages du site.
+
+- Responsive: Tailwind CSS permet de rendre l'expérience utilisateur optimale sur différents formats d'écran.
+
+### Base de données
+La base de données MySQL a été gérée avec MySQL Workbench. Les principales tables qui structurent de la base de données:
+
+- Table utilisateurs: Stockage des informations des utilisateurs.
+
+- Table produits: Stockage des informations des produits incluant les descriptions et les prix.
+
+- Table des commandes: Suivi des commandes passées par l'utilisateur.
+
+Évidemment, il y a d'autres tables intermédiaires mais elles reposent principalement sur ces tables.
 
 ## Site du projet
 
-[Accès au site du projet](https://url_to_fill)
+[Accès au site du projet](https://dev3.l2-2.ephec-ti.be/)
 
 
 ## Liens vers les outils
