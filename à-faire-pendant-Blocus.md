@@ -39,7 +39,7 @@ A finir avant 29 avril :
 * ajuster le style des fenetres qui pop-up lorsque l'on clique sur edit ou view (rendre plus petit) **(yassa)**
 * ne plus avoir les mots de clefs de cryptage plus en clair... **(gaetan) ✓**
 * Finir partie BILAN wiki : partie personelle **(gaetan ✓/ yassa /alex ✓)**
-* finir écrire BILAN toutes les parties comune car pas du tout complet (cela devrait reprendre un résumé de tout donc il y faut tout de même des beau texte avec du contenu préci par rapport au projet et non des truc vague du style : "c'était cool 👍" ) ** (alex) ✓**
+* finir écrire BILAN toutes les parties comune car pas du tout complet (cela devrait reprendre un résumé de tout donc il y faut tout de même des beau texte avec du contenu préci par rapport au projet et non des truc vague du style : "c'était cool 👍" ) **(alex) ✓**
 * finir doc **(gaetan) ✓**
 * site avec style API **(gaetan) ✓**
 * parler futur **(gaetan) ✓**
