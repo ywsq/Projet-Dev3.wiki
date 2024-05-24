@@ -39,6 +39,9 @@ _[Eléments que vous souhaitez mettre en avant pour l'évaluation : réalisation
 
 ## Global 
 
+Le projet a été mené à bien grâce à une répartition efficace des tâches et une collaboration étroite entre les membres de l'équipe. Chacun a apporté des contributions significatives, ce qui a permis de réaliser un site web fonctionnel, sécurisé, et agréable à utiliser. Voici un résumé des points forts du projet, basé sur les contributions individuelles de chacun :
+L'équipe a su conjuguer ses efforts pour offrir une solution complète et bien intégrée, tant sur le plan du frontend que du backend. L'interface utilisateur (UI) et l'expérience utilisateur (UX) ont été particulièrement soignées, en répondant aux attentes spécifiques du client et en s'assurant que le site soit à la fois professionnel et convivial.
+
 ## Alex
 
 Pour ma part, je me suis occupé du panier et des commandes. Malgré le fait que j'ai eu du mal à faire certains points, j'ai pu réaliser ce que je voulait afin d'avoir un résultat satisfaisant et fonctionnel dans l'ensemble. Cela comprend le fait de pouvoir ajouter et enlever des articles du panier facilement en accord avec la base de données. De plus, j'ai également codé une fonction permettant d'enregistrer les commandes des clients dans la base de données ainsi qu'une fonction permettant de voir les commandes des clients tout en voyant leur status pour les admins. Il y a le status "in review", qui indique que la commande a été prise en compte et sera bientôt traitée. Le status "cancel", indique que la commande a été annulée mais est toujours enregistrée dans la base de donnée. Pour finir, le status "delivered" indique que la commande a bien été livrée même si nous n'utilisons pas cette fonctions mais elle sera utile pour le client. Je me suis également occupé de faire des tests unitaires pour que le site soit toujours fonctionnel.
