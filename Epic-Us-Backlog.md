@@ -8,12 +8,11 @@
 ```
 
 # 1. Liste des utilisateurs
-]_
 * Administrateur : il est désigné pour avoir un contrôle sur les différents produits, clients, requêtes. C'est lui qui décide quel contenu ajouter, il surveille aussi l'activité des commandes et des clients.
 
-* Client connecté : [Description des spécificités de cet utilisateur, de ses besoins spécifiques et de ses droits d'accès]
+* Client connecté : c'est un utilisateur qui s'est inscrit sur le site et a créé un compte. Ce type d'utilisateur a généralement plus de droits d'accès que les visiteurs. Par exemple, ils peuvent avoir accès à des fonctionnalités spécifiques telles que la possibilité de passer des commandes, voir le prix des produits, etc.
 
-* Secrétaire: [Description des spécificités de cet utilisateur, de ses besoins spécifiques et de ses droits d'accès]
+* Visiteur: Les visiteurs sont des utilisateurs qui visitent le site sans se connecter. Ils peuvent voir le contenu public du site, mais ils n'ont pas accès à toutes les fonctionnalités. Par exemple, ils ne peuvent pas être en mesure de passer des commandes et de voir les prix. Cependant, ils peuvent parcourir les produits, lire leur descriptions et obtenir des informations générales du site.
 
 # 2. EPICs
 
