@@ -8,10 +8,8 @@
 ```
 
 # 1. Liste des utilisateurs
-
-_[La descriptions des différents types d'utilisateurs de l'application, par exemple :
 ]_
-* Administrateur : [Explication du métier]
+* Administrateur : il est désigné pour avoir un contrôle sur les différents produits, clients, requêtes. C'est lui qui décide quel contenu ajouter, il surveille aussi l'activité des commandes et des clients.
 
 * Client connecté : [Description des spécificités de cet utilisateur, de ses besoins spécifiques et de ses droits d'accès]
 
